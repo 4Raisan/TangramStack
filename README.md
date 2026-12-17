@@ -1,53 +1,47 @@
-# TangramStack
+<p align="center">
+  <img src="logo.svg" width="96" height="96" alt="Seven tangram pieces forming a square">
+</p>
 
-<img src="logo.svg" alt="TangramStack logo: seven tangram pieces forming one square" width="128" height="128">
+<h1 align="center">TangramStack</h1>
 
-**Small pieces. Complete systems.**
+<p align="center"><strong>Small pieces. Complete systems.</strong></p>
 
-A growing collection of reusable software and infrastructure components extracted from real projects, with working implementations, architecture diagrams and practical explanations.
+TangramStack collects software and infrastructure from working projects so you can reuse one piece without adopting the whole system.
 
-The logo is the seven classic tangram pieces in one square: two large triangles, one medium triangle, two small triangles, a square, and a parallelogram. The colors are dark navy, teal, and warm orange. The pieces suggest the kinds of work collected here. They are not a legend for specific folders.
+**All nine components are planned.** Each folder describes what belongs there. There’s no code to install or run yet.
 
-Pieces arrive from real projects over time. Most future pieces will come from Rashen's own projects. A folder is a reserved place, not a finished component. Anything that is not extracted yet is marked that way.
+## Component catalog
 
-A public view of how the pieces connect is planned, and not designed yet.
+| Area | Not extracted yet |
+| --- | --- |
+| [Application](application/) | [GitHub updater](application/github-updater/) · [Download manager](application/download-manager/) |
+| [Backend](backend/) | [Authentication](backend/authentication/) · [Rate limiting](backend/rate-limiting/) |
+| [Infrastructure](infrastructure/) | [Terraform](infrastructure/terraform/) · [Networking](infrastructure/networking/) |
+| [Containers](containers/) | [Docker](containers/docker/) · [Compose](containers/compose/) |
+| [Automation](automation/) | [CI/CD](automation/ci-cd/) |
 
-## How a component is structured
+Each component’s diagram belongs beside its implementation. [Architecture](architecture/) is reserved for notes and diagrams that span multiple components.
 
-A finished component holds five things:
+## What makes a piece reusable?
 
-1. A working implementation.
-2. An architecture diagram.
-3. An explanation.
-4. An integration example.
-5. Limitations.
+Take the planned GitHub updater. If you were adding it to your app, a **complete** extraction would answer five questions.
 
-Nothing here is treated as complete without those five. Missing parts stay visible. Placeholder code is not added to fill a gap.
+- **Implementation** — Which files do I need?
+- **Architecture diagram** — Where does my app call the updater, and where does it contact GitHub?
+- **Explanation** — How does it decide which release to offer?
+- **Integration example** — How can I run a first update check and tell whether it worked?
+- **Limitations** — What happens if the download stops halfway through?
 
-## Folder map
+A **partial** extraction lists the missing pieces in its README.
 
-```
-TangramStack/
-├── application/
-│   ├── github-updater/
-│   └── download-manager/
-├── backend/
-│   ├── authentication/
-│   └── rate-limiting/
-├── infrastructure/
-│   ├── terraform/
-│   └── networking/
-├── containers/
-│   ├── docker/
-│   └── compose/
-├── automation/
-│   └── ci-cd/
-├── architecture/
-└── README.md
-```
+## Contribute a piece
 
-Infrastructure, containers, and CI/CD are the least developed. Terraform, Docker, Compose, networking, and pipeline files are not invented here to look finished.
+Most pieces will come from Rashen’s own projects. If you have a working component to share, follow the [contribution guide](CONTRIBUTING.md) to isolate it, test it outside its original project and [check it for completeness](CONTRIBUTING.md#when-is-a-component-complete).
 
-## License
+## Why TangramStack?
 
-Released under the [MIT License](LICENSE). Copyright 2026 Rashen Anupama.
+The [logo](logo.svg) fits seven tangram pieces into a square. Rearrange those same pieces and you can build a boat, a bird or a house. That’s the idea behind the collection.
+
+A public view of how the software pieces fit together is planned.
+
+[MIT License](LICENSE) · Copyright 2026 Rashen Anupama

@@ -1,21 +1,32 @@
-# Contributing
+# Contributing to TangramStack
 
-TangramStack grows by extraction. A piece belongs here when it already works in a real project. Most pieces will come from Rashen's projects.
+Start with something you already use in a working project. A reserved folder tells you where a component belongs. It can stay empty until there is a real implementation to share.
 
-## Before you add code
+## Extract a component
 
-A finished component holds five things: a working implementation, an architecture diagram, an explanation, an integration example, and limitations.
+1. **Identify the source.** Describe where the component runs and which problem it solves. Link to the original revision when it is public. Check that the code and assets can be shared and keep required attribution.
+2. **Choose the smallest useful piece.** Find the closest area in the [component catalog](README.md#component-catalog). Document required dependencies, make project-specific settings configurable and leave credentials and private data out.
+3. **Try it outside the original project.** Follow the integration steps from a clean directory or a second project. Record the prerequisites, the check you ran and the result you observed. If you could only verify it in the original project, say so.
+4. **Update the catalog.** Keep the component README, its parent area's README and the root catalog consistent. Put diagrams beside the code they describe. Use [architecture/](architecture/) for notes that span multiple components.
 
-If you cannot supply all five, add what you have and say what is missing in the component README. Do not add placeholder source, and do not mark the piece complete.
+## When is a component complete?
 
-Folders that are not extracted yet should stay marked that way. Infrastructure is the furthest behind. Do not add sample Terraform, Docker, Compose, or CI files to fill those folders.
+A complete component answers five questions. Link to the relevant files from its README so a reader can check each answer.
 
-## Commits
+- [ ] **Implementation** — What code or configuration can I take into my project?
+- [ ] **Architecture diagram** — Where does it run, what calls it and which external services does it depend on?
+- [ ] **Explanation** — How does it work, and which design choices matter when adapting it?
+- [ ] **Integration example** — What do I need to set up, what do I run and what result should I see?
+- [ ] **Limitations** — Which environments, assumptions or failure cases should I account for?
 
-Commit on `main`, in small steps. One concern per commit. Use a plain imperative subject. Do not squash unrelated work together.
+Use **Not extracted yet** while the folder is reserved. Use **Partial** when real material is present but one or more items are missing. List those gaps in the component README. Use **Complete** only when all five are present.
 
-Do not start a public page that shows how the pieces connect. That view is planned, and it has not been designed.
+## Review and submit
 
-## License
+For documentation changes, follow the affected links from the rendered README and check filenames, capitalization and status against the files on disk. For code changes, include the checks you ran and any steps you could not verify. Leave sample infrastructure and placeholder implementations out of the change.
 
-This project is under the MIT license. See [LICENSE](LICENSE). Contributions are licensed the same way.
+Keep each commit focused on one concern. Use a short imperative subject such as `Document the component review process`. Maintainers work on `main` by default. If you contribute from a fork, target `main` and describe the source project, what you extracted and any remaining limits.
+
+A public view of how components connect is planned. Leave its design for a separate request.
+
+Contributions are licensed under the [MIT License](LICENSE).
