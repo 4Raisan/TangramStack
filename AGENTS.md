@@ -1,31 +1,26 @@
-# Notes for agents
+# Working on TangramStack
 
-This repository collects reusable software and infrastructure pieces taken from real projects. Most future pieces will come from Rashen's projects. Do not invent a component, a diagram, or sample infrastructure so that a folder looks done.
+TangramStack collects reusable software and infrastructure from working projects, primarily Rashen's own. Read the [catalog](README.md#component-catalog), the affected area and component READMEs, and [CONTRIBUTING.md](CONTRIBUTING.md) before changing a component.
 
-## Adding a component
+## Decide what belongs here
 
-Add a component only from a real working project. If it is not already running somewhere, leave the folder marked as not extracted yet.
+- Trace the proposed extraction to a working source. If you cannot identify one, leave the folder marked **Not extracted yet**. Never invent code, a diagram, or sample configuration to fill it.
+- Use the closest existing area. Add a new area only when none fits. Keep each component's diagram with its code. Reserve [architecture/](architecture/) for material shared across components.
+- Apply the [five completion checks](CONTRIBUTING.md#when-is-a-component-complete). For a partial extraction, name the missing items. Update the component, area and root READMEs together when status changes.
+- Preserve attribution. Keep credentials, private endpoints and source-project data out of the published files.
 
-Put the piece in the closest existing area: `application`, `backend`, `infrastructure`, `containers`, `automation`, or `architecture`. Add a new folder only when none of those fit.
+## Verify the change
 
-A finished component has five parts:
+- For an extraction, follow its integration example outside the original project when possible. Report the command, observed result and anything still unverified. Distinguish evidence from the source project from checks run here.
+- For documentation, compare claims with tracked files, follow relative links and anchors, and inspect the rendered result. A reserved folder is not evidence of a working component.
+- Review the staged diff and run `git diff --cached --check`. Keep unrelated changes out of the commit.
 
-- a working implementation
-- an architecture diagram
-- an explanation
-- an integration example
-- limitations
+## Commit and publish
 
-If any part is missing, say so in that component's README. Do not call the piece complete. Do not add placeholder source code.
+Work on `main` unless asked to use another branch. Commit and push only when authorized. Use small commits with one concern each and a plain imperative subject. For publication, confirm the destination, push to `origin main` and verify the remote commit matches the intended local head. Never force-push.
 
-## Commits
+## Leave for later
 
-Work on `main`. Make small commits, one concern each, with a plain imperative subject. Do not open a feature branch unless someone asks. Push to `origin main` when the work is ready. Do not force-push.
-
-## What to leave alone
-
-Do not start a site, page, or diagram whose job is to show how the pieces connect. That public view is planned and not designed. Wait until someone asks for it.
-
-Do not add a code of conduct, a security policy, or CI workflows until there is code to protect.
-
-Terraform, Docker, Compose, networking, and CI/CD are the least developed areas. Do not fill them with example configuration.
+- Wait for a specific request before designing the public site, page or diagram showing how pieces connect.
+- Defer a code of conduct, security policy and CI workflows until there is code to support.
+- Terraform, networking, Docker, Compose and CI/CD follow the same extraction rule. Keep their folders reserved until real configuration is available.
