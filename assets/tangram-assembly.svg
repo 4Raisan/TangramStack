@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="840" height="244" viewBox="0 0 840 244" role="img" aria-labelledby="name detail">
+<svg xmlns="http://www.w3.org/2000/svg" width="440" height="160" viewBox="0 0 440 160" role="img" aria-labelledby="name detail">
   <title id="name">TangramStack — Small pieces. Complete systems.</title>
-  <desc id="detail">Light moves around the seven fitted faces. A highlight crosses the name, and each phrase of the tagline takes a turn in teal.</desc>
+  <desc id="detail">Seven fitted pieces tilt together to reveal stacked layers. A glint crosses the title while the two phrases brighten independently.</desc>
   <!-- Mark adapted from https://github.com/4Raisan/TangramStack/blob/main/logo.svg
 MIT License
 
@@ -34,15 +34,8 @@ SOFTWARE.
     <linearGradient id="amber" x2=".7" y2="1">
       <stop stop-color="#ffcc81"/><stop offset=".56" stop-color="#ff9956"/><stop offset="1" stop-color="#d4743a"/>
     </linearGradient>
-    <linearGradient id="edge" x2=".5" y2="1">
-      <stop stop-color="#437187"/><stop offset="1" stop-color="#102237"/>
-    </linearGradient>
-    <linearGradient id="rim" x2=".1" y2="1">
-      <stop stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity=".12"/>
-    </linearGradient>
-    <linearGradient id="light" x1="0" y1="0" x2="1" y2=".45">
-      <stop stop-color="white" stop-opacity="0"/><stop offset=".47" stop-color="white"/>
-      <stop offset=".8" stop-color="white" stop-opacity="0"/>
+    <linearGradient id="rim" x2=".18" y2="1">
+      <stop stop-color="white" stop-opacity=".84"/><stop offset="1" stop-color="white" stop-opacity=".08"/>
     </linearGradient>
     <polygon id="p0" points="1.15,77.22 1.15,2.78 38.37,40.00"/>
     <polygon id="p1" points="2.78,1.15 77.22,1.15 40.00,38.37"/>
@@ -51,6 +44,22 @@ SOFTWARE.
     <polygon id="p4" points="22.78,58.85 57.22,58.85 40.00,41.63"/>
     <polygon id="p5" points="42.78,78.85 78.85,78.85 78.85,42.78"/>
     <polygon id="p6" points="78.85,37.22 78.85,2.78 61.63,20.00"/>
+    <g id="tiles" stroke="url(#rim)" stroke-width=".7" stroke-linejoin="round">
+      <use href="#p0" fill="url(#blue)"/>
+      <use href="#p1" fill="url(#blue)"/>
+      <use href="#p2" fill="url(#teal)"/>
+      <use href="#p3" fill="url(#teal)"/>
+      <use href="#p4" fill="url(#amber)"/>
+      <use href="#p5" fill="url(#amber)"/>
+      <use href="#p6" fill="url(#amber)"/>
+    </g>
+    <linearGradient id="foundation" x2="1" y2=".55">
+      <stop stop-color="#589ce8"/><stop offset="1" stop-color="#24568d"/>
+    </linearGradient>
+    <linearGradient id="middle" x2="1" y2=".6">
+      <stop stop-color="#62ecce"/><stop offset="1" stop-color="#11978e"/>
+    </linearGradient>
+    <path id="sheet" d="M3 1H77Q79 1 79 3V77Q79 79 77 79H3Q1 79 1 77V3Q1 1 3 1Z"/>
     <linearGradient id="spectrum" x1="0" y1="1" x2="1" y2=".85">
       <stop stop-color="var(--sea)" stop-opacity="0"/>
       <stop offset=".36" stop-color="var(--sea)"/>
@@ -70,80 +79,57 @@ SOFTWARE.
       .accent { fill: #71dfc7 }
       .tagline { fill: #bed2e4 }
     }
-    .reflection, .sweep { opacity: 0 }
+    .underlay, .sweep { opacity: 0 }
     @media (prefers-reduced-motion: no-preference) {
-      /* Light visits the fitted faces clockwise. The geometry stays fixed. */
-      .reflection { animation: facet 5.4s ease-in-out var(--lag) infinite }
-      @keyframes facet {
-        0%, 29%, 100% { opacity: 0 }
-        12% { opacity: .56 }
+      /* Each sheet pivots as a unit around the centre of the 80-unit mark. */
+      .plane {
+        transform-origin: 40px 40px;
+        animation: stack 6.4s cubic-bezier(.45,0,.18,1) infinite;
+      }
+      .underlay { animation: layers 6.4s ease-in-out infinite }
+      @keyframes stack {
+        0%, 10%, 77%, 100% { transform: translateY(0) scale(1) rotate(0deg) }
+        34%, 48% { transform: translateY(var(--height)) scale(.825,.48) rotate(-45deg) }
+        57% { transform: translateY(var(--height)) scale(.825,.51) rotate(-45deg) }
+      }
+      @keyframes layers {
+        0%, 13%, 74%, 100% { opacity: 0 }
+        25%, 62% { opacity: 1 }
       }
 
-      .sweep { animation: polish 7.1s cubic-bezier(.42,0,.32,1) infinite }
+      .sweep { animation: polish 4.7s cubic-bezier(.36,0,.32,1) infinite }
       @keyframes polish {
-        0%, 13% { transform: translateX(0); opacity: 0 }
-        17% { opacity: 1 }
-        48% { opacity: 1 }
-        52%, 100% { transform: translateX(760px); opacity: 0 }
+        0%, 7% { transform: translateX(0); opacity: 0 }
+        14%, 59% { opacity: .96 }
+        65%, 100% { transform: translateX(380px); opacity: 0 }
       }
 
-      .tagline tspan { animation: emphasis 9.2s ease-in-out infinite }
-      .tagline tspan + tspan { animation-delay: 2.2s }
+      .tagline tspan { animation: emphasis 5.8s ease-in-out infinite }
+      .tagline tspan + tspan { animation-delay: -2.9s }
       @keyframes emphasis {
-        0%, 32%, 100% { fill: inherit }
-        11%, 20% { fill: var(--sea) }
+        0%, 52%, 100% { fill: inherit }
+        17%, 31% { fill: var(--sea) }
       }
     }
   </style>
-  <g transform="translate(69 48) scale(1.8)">
-    <g>
-      <use href="#p0" fill="#000c19" opacity=".65" y="3.4"/>
-      <use href="#p0" fill="url(#edge)" y="1.7"/>
-      <use href="#p0" fill="url(#blue)" stroke="url(#rim)" stroke-width=".65" stroke-linejoin="round"/>
-      <use href="#p0" fill="url(#light)" class="reflection" style="--lag:1.9s"/>
+  <g transform="translate(32 30) scale(1.22)">
+    <g class="underlay">
+      <use href="#sheet" class="plane" style="--height:21px" fill="#153a65"/>
+      <use href="#sheet" class="plane" style="--height:17px" fill="url(#foundation)" stroke="#82bafa" stroke-width=".8"/>
+      <use href="#sheet" class="plane" style="--height:5px" fill="#0a625f"/>
+      <use href="#sheet" class="plane" style="--height:1px" fill="url(#middle)" stroke="#8cf5dc" stroke-width=".8"/>
     </g>
-    <g>
-      <use href="#p1" fill="#000c19" opacity=".65" y="3.4"/>
-      <use href="#p1" fill="url(#edge)" y="1.7"/>
-      <use href="#p1" fill="url(#blue)" stroke="url(#rim)" stroke-width=".65" stroke-linejoin="round"/>
-      <use href="#p1" fill="url(#light)" class="reflection" style="--lag:0s"/>
-    </g>
-    <g>
-      <use href="#p2" fill="#000c19" opacity=".65" y="3.4"/>
-      <use href="#p2" fill="url(#edge)" y="1.7"/>
-      <use href="#p2" fill="url(#teal)" stroke="url(#rim)" stroke-width=".65" stroke-linejoin="round"/>
-      <use href="#p2" fill="url(#light)" class="reflection" style="--lag:1.52s"/>
-    </g>
-    <g>
-      <use href="#p3" fill="#000c19" opacity=".65" y="3.4"/>
-      <use href="#p3" fill="url(#edge)" y="1.7"/>
-      <use href="#p3" fill="url(#teal)" stroke="url(#rim)" stroke-width=".65" stroke-linejoin="round"/>
-      <use href="#p3" fill="url(#light)" class="reflection" style="--lag:0.76s"/>
-    </g>
-    <g>
-      <use href="#p4" fill="#000c19" opacity=".65" y="3.4"/>
-      <use href="#p4" fill="url(#edge)" y="1.7"/>
-      <use href="#p4" fill="url(#amber)" stroke="url(#rim)" stroke-width=".65" stroke-linejoin="round"/>
-      <use href="#p4" fill="url(#light)" class="reflection" style="--lag:2.28s"/>
-    </g>
-    <g>
-      <use href="#p5" fill="#000c19" opacity=".65" y="3.4"/>
-      <use href="#p5" fill="url(#edge)" y="1.7"/>
-      <use href="#p5" fill="url(#amber)" stroke="url(#rim)" stroke-width=".65" stroke-linejoin="round"/>
-      <use href="#p5" fill="url(#light)" class="reflection" style="--lag:1.14s"/>
-    </g>
-    <g>
-      <use href="#p6" fill="#000c19" opacity=".65" y="3.4"/>
-      <use href="#p6" fill="url(#edge)" y="1.7"/>
-      <use href="#p6" fill="url(#amber)" stroke="url(#rim)" stroke-width=".65" stroke-linejoin="round"/>
-      <use href="#p6" fill="url(#light)" class="reflection" style="--lag:0.38s"/>
+    <use href="#sheet" class="plane" style="--height:-11px" y="2.6" fill="#122d46"/>
+    <g class="plane" style="--height:-15px">
+      <use href="#sheet" fill="#132c40"/>
+      <use href="#tiles"/>
     </g>
   </g>
-  <g transform="translate(19 0)" font-family="Segoe UI, Arial, sans-serif">
-    <text id="wordmark" font-family="Segoe UI, Arial, sans-serif" x="249" y="130" class="name" font-size="80" font-weight="700" letter-spacing="-2">Tangram<tspan class="accent">Stack</tspan></text>
+  <g font-family="Segoe UI, Arial, sans-serif">
+    <text id="wordmark" x="144" y="83" font-family="Segoe UI, Arial, sans-serif" class="name" font-size="42" font-weight="700" letter-spacing="-1" textLength="264" lengthAdjust="spacingAndGlyphs">Tangram<tspan class="accent">Stack</tspan></text>
     <g clip-path="url(#letters)">
-      <rect class="sweep" x="40" y="50" width="200" height="104" fill="url(#spectrum)"/>
+      <rect class="sweep" x="32" y="40" width="110" height="56" fill="url(#spectrum)"/>
     </g>
-    <text x="253" y="181" class="tagline" textLength="505" lengthAdjust="spacingAndGlyphs" font-size="35" font-weight="400" letter-spacing=".2"><tspan>Small pieces.</tspan> <tspan>Complete systems.</tspan></text>
+    <text x="146" y="113" class="tagline" textLength="262" lengthAdjust="spacingAndGlyphs" font-size="18.5" font-weight="500"><tspan>Small pieces.</tspan> <tspan>Complete systems.</tspan></text>
   </g>
 </svg>

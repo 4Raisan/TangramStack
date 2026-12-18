@@ -1,7 +1,7 @@
 <h1 align="center">
   <picture>
     <source media="(prefers-reduced-motion: no-preference)" srcset="assets/tangram-assembly.svg">
-    <img src="assets/tangram-static.svg" width="840" alt="TangramStack — Small pieces. Complete systems.">
+    <img src="assets/tangram-static.svg" width="440" alt="TangramStack — Small pieces. Complete systems.">
   </picture>
 </h1>
 
