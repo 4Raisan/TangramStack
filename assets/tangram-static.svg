@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="160" viewBox="0 0 440 160" role="img" aria-labelledby="name detail">
-  <title id="name">TangramStack — Small pieces. Complete systems.</title>
+  <title id="name">TangramStack — A small piece for complete systems.</title>
   <desc id="detail">Seven fitted navy, teal and orange tangram pieces form a square.</desc>
   <!-- Mark adapted from https://github.com/4Raisan/TangramStack/blob/main/logo.svg
 MIT License
@@ -74,6 +74,6 @@ SOFTWARE.
   </g>
   <g font-family="Segoe UI, Arial, sans-serif">
     <text id="wordmark" x="144" y="83" font-family="Segoe UI, Arial, sans-serif" class="name" font-size="42" font-weight="700" letter-spacing="-1" textLength="264" lengthAdjust="spacingAndGlyphs">Tangram<tspan class="accent">Stack</tspan></text>
-    <text x="146" y="113" class="tagline" textLength="262" lengthAdjust="spacingAndGlyphs" font-size="18.5" font-weight="500"><tspan>Small pieces.</tspan> <tspan>Complete systems.</tspan></text>
+    <text x="146" y="113" class="tagline" textLength="262" lengthAdjust="spacingAndGlyphs" font-size="18.5" font-weight="500"><tspan>A small piece</tspan> <tspan>for complete systems.</tspan></text>
   </g>
 </svg>

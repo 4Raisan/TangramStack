@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="440" height="160" viewBox="0 0 440 160" role="img" aria-labelledby="name detail">
-  <title id="name">TangramStack — Small pieces. Complete systems.</title>
+  <title id="name">TangramStack — A small piece for complete systems.</title>
   <desc id="detail">Seven fitted pieces tilt together to reveal stacked layers. A glint crosses the title while the two phrases brighten independently.</desc>
   <!-- Mark adapted from https://github.com/4Raisan/TangramStack/blob/main/logo.svg
 MIT License
@@ -130,6 +130,6 @@ SOFTWARE.
     <g clip-path="url(#letters)">
       <rect class="sweep" x="32" y="40" width="110" height="56" fill="url(#spectrum)"/>
     </g>
-    <text x="146" y="113" class="tagline" textLength="262" lengthAdjust="spacingAndGlyphs" font-size="18.5" font-weight="500"><tspan>Small pieces.</tspan> <tspan>Complete systems.</tspan></text>
+    <text x="146" y="113" class="tagline" textLength="262" lengthAdjust="spacingAndGlyphs" font-size="18.5" font-weight="500"><tspan>A small piece</tspan> <tspan>for complete systems.</tspan></text>
   </g>
 </svg>
