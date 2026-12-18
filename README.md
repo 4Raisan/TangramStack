@@ -1,10 +1,9 @@
-<p align="center">
-  <img src="logo.svg" width="96" height="96" alt="Seven tangram pieces forming a square">
-</p>
-
-<h1 align="center">TangramStack</h1>
-
-<p align="center"><strong>Small pieces. Complete systems.</strong></p>
+<h1 align="center">
+  <picture>
+    <source media="(prefers-reduced-motion: no-preference)" srcset="assets/tangram-assembly.svg">
+    <img src="assets/tangram-static.svg" width="840" alt="TangramStack — Small pieces. Complete systems.">
+  </picture>
+</h1>
 
 TangramStack collects software and infrastructure from working projects so you can reuse one piece without adopting the whole system.
 

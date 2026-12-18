@@ -1,0 +1,102 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="244" viewBox="0 0 840 244" role="img" aria-labelledby="name detail">
+  <title id="name">TangramStack — Small pieces. Complete systems.</title>
+  <desc id="detail">Seven colored tangram pieces form a square.</desc>
+  <!-- Mark adapted from https://github.com/4Raisan/TangramStack/blob/main/logo.svg
+MIT License
+
+Copyright (c) 2026 Rashen Anupama
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+  -->
+  <defs>
+    <linearGradient id="blue" x2=".7" y2="1">
+      <stop stop-color="#86beed"/><stop offset=".54" stop-color="#4680b6"/><stop offset="1" stop-color="#2e5984"/>
+    </linearGradient>
+    <linearGradient id="teal" x2=".55" y2="1">
+      <stop stop-color="#69e5c9"/><stop offset=".55" stop-color="#26b8a7"/><stop offset="1" stop-color="#1a7a72"/>
+    </linearGradient>
+    <linearGradient id="amber" x2=".7" y2="1">
+      <stop stop-color="#ffcc81"/><stop offset=".56" stop-color="#ff9956"/><stop offset="1" stop-color="#d4743a"/>
+    </linearGradient>
+    <linearGradient id="edge" x2=".5" y2="1">
+      <stop stop-color="#437187"/><stop offset="1" stop-color="#102237"/>
+    </linearGradient>
+    <linearGradient id="rim" x2=".1" y2="1">
+      <stop stop-color="#fff" stop-opacity=".9"/><stop offset="1" stop-color="#fff" stop-opacity=".12"/>
+    </linearGradient>
+    <polygon id="p0" points="1.15,77.22 1.15,2.78 38.37,40.00"/>
+    <polygon id="p1" points="2.78,1.15 77.22,1.15 40.00,38.37"/>
+    <polygon id="p2" points="2.78,78.85 39.52,78.85 57.22,61.15 20.48,61.15"/>
+    <polygon id="p3" points="41.63,40.00 60.00,58.37 78.37,40.00 60.00,21.63"/>
+    <polygon id="p4" points="22.78,58.85 57.22,58.85 40.00,41.63"/>
+    <polygon id="p5" points="42.78,78.85 78.85,78.85 78.85,42.78"/>
+    <polygon id="p6" points="78.85,37.22 78.85,2.78 61.63,20.00"/>
+  </defs>
+  <style>
+    .name { fill: #183650 }
+    .accent { fill: #087368 }
+    .tagline { fill: #344e64 }
+    @media (prefers-color-scheme: dark) {
+      .name { fill: #eef6ff }
+      .accent { fill: #71dfc7 }
+      .tagline { fill: #bed2e4 }
+    }
+  </style>
+  <g transform="translate(69 48) scale(1.8)">
+    <g>
+      <use href="#p0" fill="#000c19" opacity=".65" class="shadow" y="3.4"/>
+      <use href="#p0" fill="url(#edge)" y="1.7"/>
+      <use href="#p0" fill="url(#blue)" stroke="url(#rim)" stroke-width=".65" stroke-linejoin="round"/>
+    </g>
+    <g>
+      <use href="#p1" fill="#000c19" opacity=".65" class="shadow" y="3.4"/>
+      <use href="#p1" fill="url(#edge)" y="1.7"/>
+      <use href="#p1" fill="url(#blue)" stroke="url(#rim)" stroke-width=".65" stroke-linejoin="round"/>
+    </g>
+    <g>
+      <use href="#p2" fill="#000c19" opacity=".65" class="shadow" y="3.4"/>
+      <use href="#p2" fill="url(#edge)" y="1.7"/>
+      <use href="#p2" fill="url(#teal)" stroke="url(#rim)" stroke-width=".65" stroke-linejoin="round"/>
+    </g>
+    <g>
+      <use href="#p3" fill="#000c19" opacity=".65" class="shadow" y="3.4"/>
+      <use href="#p3" fill="url(#edge)" y="1.7"/>
+      <use href="#p3" fill="url(#teal)" stroke="url(#rim)" stroke-width=".65" stroke-linejoin="round"/>
+    </g>
+    <g>
+      <use href="#p4" fill="#000c19" opacity=".65" class="shadow" y="3.4"/>
+      <use href="#p4" fill="url(#edge)" y="1.7"/>
+      <use href="#p4" fill="url(#amber)" stroke="url(#rim)" stroke-width=".65" stroke-linejoin="round"/>
+    </g>
+    <g>
+      <use href="#p5" fill="#000c19" opacity=".65" class="shadow" y="3.4"/>
+      <use href="#p5" fill="url(#edge)" y="1.7"/>
+      <use href="#p5" fill="url(#amber)" stroke="url(#rim)" stroke-width=".65" stroke-linejoin="round"/>
+    </g>
+    <g>
+      <use href="#p6" fill="#000c19" opacity=".65" class="shadow" y="3.4"/>
+      <use href="#p6" fill="url(#edge)" y="1.7"/>
+      <use href="#p6" fill="url(#amber)" stroke="url(#rim)" stroke-width=".65" stroke-linejoin="round"/>
+    </g>
+  </g>
+  <g transform="translate(19 0)" font-family="Segoe UI, Arial, sans-serif">
+    <text x="249" y="130" class="name" font-size="80" font-weight="700" letter-spacing="-2">Tangram<tspan class="accent">Stack</tspan></text>
+    <text x="253" y="181" class="tagline" textLength="505" lengthAdjust="spacingAndGlyphs" font-size="35" font-weight="400" letter-spacing=".2">Small pieces. Complete systems.</text>
+  </g>
+</svg>
