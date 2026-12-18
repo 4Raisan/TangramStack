@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="440" height="160" viewBox="0 0 440 160" role="img" aria-labelledby="name detail">
+<svg xmlns="http://www.w3.org/2000/svg" width="506" height="184" viewBox="0 0 440 160" role="img" aria-labelledby="name detail">
   <title id="name">TangramStack — A small piece for complete systems.</title>
   <desc id="detail">Seven fitted pieces tilt together to reveal stacked layers. A glint crosses the title while the two phrases brighten independently.</desc>
   <!-- Mark adapted from https://github.com/4Raisan/TangramStack/blob/main/logo.svg
@@ -81,16 +81,16 @@ SOFTWARE.
     }
     .underlay, .sweep { opacity: 0 }
     @media (prefers-reduced-motion: no-preference) {
-      /* Each sheet pivots as a unit around the centre of the 80-unit mark. */
+      /* Offset the pivot slightly as the square widens to keep the title gap proportional. */
       .plane {
         transform-origin: 40px 40px;
         animation: stack 6.4s cubic-bezier(.45,0,.18,1) infinite;
       }
       .underlay { animation: layers 6.4s ease-in-out infinite }
       @keyframes stack {
-        0%, 10%, 77%, 100% { transform: translateY(0) scale(1) rotate(0deg) }
-        34%, 48% { transform: translateY(var(--height)) scale(.825,.48) rotate(-45deg) }
-        57% { transform: translateY(var(--height)) scale(.825,.51) rotate(-45deg) }
+        0%, 10%, 77%, 100% { transform: translate(0,0) scale(1) rotate(0deg) }
+        34%, 48% { transform: translate(2.25px,var(--height)) scale(.825,.48) rotate(-45deg) }
+        57% { transform: translate(2.25px,var(--height)) scale(.825,.51) rotate(-45deg) }
       }
       @keyframes layers {
         0%, 13%, 74%, 100% { opacity: 0 }
@@ -112,7 +112,7 @@ SOFTWARE.
       }
     }
   </style>
-  <g transform="translate(32 30) scale(1.22)">
+  <g transform="translate(29.5 30) scale(1.22)">
     <g class="underlay">
       <use href="#sheet" class="plane" style="--height:21px" fill="#153a65"/>
       <use href="#sheet" class="plane" style="--height:17px" fill="url(#foundation)" stroke="#82bafa" stroke-width=".8"/>
@@ -125,7 +125,7 @@ SOFTWARE.
       <use href="#tiles"/>
     </g>
   </g>
-  <g font-family="Segoe UI, Arial, sans-serif">
+  <g transform="translate(2.5 0)" font-family="Segoe UI, Arial, sans-serif">
     <text id="wordmark" x="144" y="83" font-family="Segoe UI, Arial, sans-serif" class="name" font-size="42" font-weight="700" letter-spacing="-1" textLength="264" lengthAdjust="spacingAndGlyphs">Tangram<tspan class="accent">Stack</tspan></text>
     <g clip-path="url(#letters)">
       <rect class="sweep" x="32" y="40" width="110" height="56" fill="url(#spectrum)"/>
