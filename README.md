@@ -13,6 +13,8 @@ TangramStack collects software and infrastructure from working projects so you c
 
 **[GitHub Release Updater](application/github-updater/)** checks for a matching app build at launch and verifies the download before handing it to your app.
 
+**[yt-dlp Dependency Updater](application/yt-dlp-updater/)** updates the downloader and its JavaScript helper together, validates them and reopens your Python app once.
+
 Eight more components are planned.
 
 | Area | Not extracted yet |
