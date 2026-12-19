@@ -22,8 +22,27 @@ Release/
 
 - Name each download `ProjectName-Version-Platform-Arch-Kind.ext`. Omit architecture when universal or unnecessary. Include only actual targets. Keep native extensions and any filenames required by package managers or updaters. A cross-platform skill needs only its versioned ZIP, such as `repo-manager-1.4.0.zip`, with the skill directory inside.
 - Include one `README.md` covering the version, available filenames, platform choices, prerequisites and launch or installation steps. Checksums are optional unless the release process requires them. Use one SHA256 manifest with an entry per download or adjacent per-file checksum files if required.
-- Add `/Release/` to the root `.gitignore`. Confirm `git check-ignore -v -- Release/README.md` matches and `git ls-files -- Release/` is empty. Check existing case variants and tracked files separately. Preserve prior builds and coordinate migrations. Verify there are no subdirectories or unrelated files before delivery.
+- Add `/Release/` to the root `.gitignore`. Confirm `git check-ignore -v -- Release/README.md` matches and `git ls-files -- Release/` is empty. Check existing case variants and tracked files separately. Follow [Universal Trash](#universal-trash) before replacing a local version. Verify there are no subdirectories or unrelated files before delivery.
 - Inspect build scripts, CI upload patterns, installer URLs, update manifests and README links before changing published names or paths. Keep older channels working. Verify the intended filenames against the built files, reject stale versions and unexpected extras, then generate checksums over the final bytes. Upload only approved files as GitHub Release assets after authorization. Keep the local directory out of commits and README download links.
+
+## Universal Trash
+
+Keep two local generations per project. Use the actual project root and its parent. For a project named `Project X`, the final layout after a successful upgrade is:
+
+```text
+Project X/Release/       current build (v4)
+Project X Trash/         previous build (v3)
+```
+
+Both directories are flat. All supported platforms and variants move together with their matching README, optional checksums and other identified release sidecars. Keep the trash outside the project and out of Git. This policy covers generated local release files only. Never use it to purge source, user data, logs, unrelated files, other projects, tags or GitHub Releases.
+
+1. **Inventory first.** Identify versions from the build configuration, release metadata and asset names. Compare using the project's version rules. Do not infer order from timestamps or alphabetical sorting. Record exact paths and hashes for each generation, including unversioned files. Resolve paths and check the expected parent. Reject symlinks, junctions, overlapping locations and ambiguous ownership. Stop on unrecognized contents or interrupted rotations and report what needs recovery.
+2. **Stage the complete new build separately.** Verify all intended downloads, README, checksums and required tests before changing either retained set. A failed or incomplete build leaves both sets untouched. On the first build, create only `Release/`. A same-version rebuild must not evict the previous version. Handle downgrades or channel changes explicitly.
+3. **Rotate with a rollback path.** For v4 replacing v3, temporarily park the existing v2 trash in a unique staging location beside the project. Move the complete v3 set to `Project X Trash/` and promote the staged v4 set to `Project X/Release/`. Use same-volume renames where possible. Never overwrite a collision. Verify both final inventories and hashes against the recorded sets. On failure restore the original locations when safe, preserve recovery copies and report partial moves. Do not prune anything on failure.
+4. **Prune only after verification.** With explicit permission for permanent retention cleanup, permanently delete only the parked v2 files identified in step 1. Recheck each path and hash immediately before deletion. Remove only empty staging directories. Never recursively clear a project or trash folder. Without permission, keep the parked set and report its path and size. A request to commit or push alone does not authorize deletion.
+5. **Check the result.** Confirm exactly one version in each occupied folder, check that neither set is tracked, and report current, retained and removed versions, locations and any exceptions. Repeating the operation on an already rotated build must leave the rollback copy intact.
+
+For an existing mixed `Release/` with several versions, inventory each set first. Keep the newest verified version and its immediate predecessor. Apply the same checks and permission boundary to any older known files. Leave files whose version cannot be established untouched.
 
 ## Desktop distribution
 

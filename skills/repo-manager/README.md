@@ -2,7 +2,7 @@
 
 Repo Manager is a Codex skill for maintaining GitHub projects. Use it to audit a README, draw an architecture diagram, prepare a desktop build or follow an issue through review.
 
-**1.4.0-rc.2** · Complete extraction based on the Repo Manager 1.3.0 skill used for TangramStack's README · [MIT license](LICENSE)
+**1.4.0-rc.3** · Complete extraction based on the Repo Manager 1.3.0 skill used for TangramStack's README · [MIT license](LICENSE)
 
 ## Try a read-only audit
 
@@ -34,6 +34,12 @@ Repo Manager is a Codex skill for maintaining GitHub projects. Use it to audit a
 | [Follow a PR](references/contributions.md#follow-an-issue-through-review) | Inspect current checks, reviews and comments. Report what still blocks readiness. |
 
 A request to edit files leaves commits and pushes to separate explicit instructions. The bundled PR guide works independently of `github-pr-workflow`.
+
+## Universal Trash
+
+When a new build is ready, keep one local rollback version. For example, after verifying version 4, `Project X/Release/` contains version 4 and `Project X Trash/` beside the project contains version 3. Remove version 2 from trash only after both sets pass verification and permanent cleanup is authorized. A failed build leaves the previous versions in place.
+
+The [rotation procedure](references/releases.md#universal-trash) covers downloads, their README and checksums. It leaves application data and GitHub Releases alone. Codex follows it during release work. There is no background deletion service.
 
 ## Try the banner
 

@@ -1,8 +1,8 @@
 ---
 name: repo-manager
-description: Use Repo Manager for GitHub repository audits and cleanup, README creation and review, animated SVG banners, screenshots, architecture diagrams, CI badges, About and topics, licensing, local Setup and Portable builds, dependency repair, startup and About versions, GitHub updates and releases, deployments, commits, open-source issues, draft PRs and review follow-up.
+description: Use Repo Manager for GitHub repository audits and cleanup, README creation and review, animated SVG banners, screenshots, architecture diagrams, CI badges, About and topics, licensing, local Setup and Portable builds, Universal Trash release rotation, dependency repair, startup and About versions, GitHub updates and releases, deployments, commits, open-source issues, draft PRs and review follow-up.
 metadata:
-  version: "1.4.0-rc.2"
+  version: "1.4.0-rc.3"
 ---
 
 # Repo Manager
@@ -18,6 +18,8 @@ With no additional scope, perform a read-only audit and show up to three priorit
 ## Start with evidence
 
 For desktop builds, use one flat, Git-ignored `Release/` at the project root. Put the project name, version, platform and Setup or Portable in each filename. Keep one README and optional checksums alongside the files. See [local release files](references/releases.md#local-release-files).
+
+For every local version change, follow [Universal Trash](references/releases.md#universal-trash) before replacing any build. Keep only the current version in `Release/` and the immediately previous one in a sibling `<Project> Trash/` folder. Check both before permanently removing older managed artifacts within authorized scope.
 
 For local-only work, use the checkout and supplied evidence. Mark live facts unverified. For an offline request, skip remote calls. Treat “make the changes” as permission to edit within scope only. A commit needs an explicit commit request. A push needs an explicit push request. Check the requested destination and effects before acting.
 
