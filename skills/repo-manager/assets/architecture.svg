@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 340" width="760" height="340" role="img" aria-labelledby="title desc">
+  <title id="title">How Repo Manager works in Codex</title>
+  <desc id="desc">A request selects a guide and starts a project inspection. A read-only audit reports findings. Requested local edits are verified. GitHub access is optional and writes require authorization.</desc>
+  <style>
+    text { font: 17px system-ui, sans-serif; fill: #384c62; text-anchor: middle }
+    .head { font-size: 21px; font-weight: 650; fill: #102b43 }
+    .node { fill: #f2f7fc; stroke: #7a9dbd; stroke-width: 1.5 }
+    .result { fill: #e2f8f4; stroke: #208575 }
+    .line { stroke: #416a8b; stroke-width: 2; fill: none; marker-end: url(#arrow) }
+    .tip { fill: #416a8b }
+    @media (prefers-color-scheme: dark) {
+      text { fill: #c2d7ea }
+      .head { fill: #f3f9ff }
+      .node { fill: #112637; stroke: #5184aa }
+      .result { fill: #103633; stroke: #53c9b4 }
+      .line { stroke: #92b9d8 }
+      .tip { fill: #92b9d8 }
+    }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" markerWidth="5" markerHeight="5" refX="10" refY="5" orient="auto"><path class="tip" d="M0 0 10 5 0 10Z"/></marker>
+  </defs>
+  <g class="node">
+    <rect x="8" y="8" width="212" height="78" rx="12"/>
+    <rect x="274" y="8" width="212" height="78" rx="12"/>
+    <rect x="540" y="8" width="212" height="78" rx="12"/>
+    <rect x="540" y="131" width="212" height="78" rx="12"/>
+    <rect x="274" y="254" width="212" height="78" rx="12"/>
+    <rect class="result" x="8" y="254" width="212" height="78" rx="12"/>
+  </g>
+  <path class="line" d="M220 47H273"/>
+  <path class="line" d="M486 47H539"/>
+  <path class="line" stroke-dasharray="6 5" d="M646 86V130"/>
+  <path class="line" d="M540 62H514V150H114V253"/>
+  <path class="line" d="M540 76H526V192H380V253"/>
+  <path class="line" d="M274 293H221"/>
+  <path class="line" stroke-dasharray="6 5" d="M646 209V293H487"/>
+  <text class="head" x="114" y="41">Your request</text><text x="114" y="66">Scope in Codex</text>
+  <text class="head" x="380" y="41">Repo Manager</text><text x="380" y="66">Select a guide</text>
+  <text class="head" x="646" y="41">Inspect</text><text x="646" y="66">Files and Git state</text>
+  <text class="head" x="646" y="164">GitHub</text><text x="646" y="189">Optional live checks</text>
+  <text x="192" y="139">Read-only audit</text>
+  <text x="447" y="181">Local edits</text>
+  <text class="head" x="380" y="287">Verify</text><text x="380" y="312">Results and gaps</text>
+  <text class="head" x="114" y="287">Report</text><text x="114" y="312">Evidence and limits</text>
+</svg>

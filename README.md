@@ -7,9 +7,11 @@
 
 TangramStack collects software and infrastructure from working projects so you can reuse one piece without adopting the whole system.
 
-**All nine components are planned.** Each folder describes what belongs there. There’s no code to install or run yet.
-
 ## Component catalog
+
+**[Repo Manager](skills/repo-manager/)** is a Codex skill for reviewing repositories, building animated README banners, packaging apps and preparing pull requests and releases. [Try a read-only audit](skills/repo-manager/README.md#try-a-read-only-audit) or browse [Skills](skills/).
+
+Nine more components are planned.
 
 | Area | Not extracted yet |
 | --- | --- |

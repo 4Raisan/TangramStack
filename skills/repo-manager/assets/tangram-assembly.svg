@@ -1,0 +1,135 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="506" height="184" viewBox="0 0 440 160" role="img" aria-labelledby="name detail">
+  <title id="name">TangramStack — A small piece for complete systems.</title>
+  <desc id="detail">Seven fitted pieces tilt together to reveal stacked layers. A glint crosses the title while the two phrases brighten independently.</desc>
+  <!-- Mark adapted from https://github.com/4Raisan/TangramStack/blob/main/logo.svg
+MIT License
+
+Copyright (c) 2026 Rashen Anupama
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+  -->
+  <defs>
+    <linearGradient id="blue" x2=".7" y2="1">
+      <stop stop-color="#86beed"/><stop offset=".54" stop-color="#4680b6"/><stop offset="1" stop-color="#2e5984"/>
+    </linearGradient>
+    <linearGradient id="teal" x2=".55" y2="1">
+      <stop stop-color="#69e5c9"/><stop offset=".55" stop-color="#26b8a7"/><stop offset="1" stop-color="#1a7a72"/>
+    </linearGradient>
+    <linearGradient id="amber" x2=".7" y2="1">
+      <stop stop-color="#ffcc81"/><stop offset=".56" stop-color="#ff9956"/><stop offset="1" stop-color="#d4743a"/>
+    </linearGradient>
+    <linearGradient id="rim" x2=".18" y2="1">
+      <stop stop-color="white" stop-opacity=".84"/><stop offset="1" stop-color="white" stop-opacity=".08"/>
+    </linearGradient>
+    <polygon id="p0" points="1.15,77.22 1.15,2.78 38.37,40.00"/>
+    <polygon id="p1" points="2.78,1.15 77.22,1.15 40.00,38.37"/>
+    <polygon id="p2" points="2.78,78.85 39.52,78.85 57.22,61.15 20.48,61.15"/>
+    <polygon id="p3" points="41.63,40.00 60.00,58.37 78.37,40.00 60.00,21.63"/>
+    <polygon id="p4" points="22.78,58.85 57.22,58.85 40.00,41.63"/>
+    <polygon id="p5" points="42.78,78.85 78.85,78.85 78.85,42.78"/>
+    <polygon id="p6" points="78.85,37.22 78.85,2.78 61.63,20.00"/>
+    <g id="tiles" stroke="url(#rim)" stroke-width=".7" stroke-linejoin="round">
+      <use href="#p0" fill="url(#blue)"/>
+      <use href="#p1" fill="url(#blue)"/>
+      <use href="#p2" fill="url(#teal)"/>
+      <use href="#p3" fill="url(#teal)"/>
+      <use href="#p4" fill="url(#amber)"/>
+      <use href="#p5" fill="url(#amber)"/>
+      <use href="#p6" fill="url(#amber)"/>
+    </g>
+    <linearGradient id="foundation" x2="1" y2=".55">
+      <stop stop-color="#589ce8"/><stop offset="1" stop-color="#24568d"/>
+    </linearGradient>
+    <linearGradient id="middle" x2="1" y2=".6">
+      <stop stop-color="#62ecce"/><stop offset="1" stop-color="#11978e"/>
+    </linearGradient>
+    <path id="sheet" d="M3 1H77Q79 1 79 3V77Q79 79 77 79H3Q1 79 1 77V3Q1 1 3 1Z"/>
+    <linearGradient id="spectrum" x1="0" y1="1" x2="1" y2=".85">
+      <stop stop-color="var(--sea)" stop-opacity="0"/>
+      <stop offset=".36" stop-color="var(--sea)"/>
+      <stop offset=".68" stop-color="var(--sky)"/>
+      <stop offset="1" stop-color="var(--sky)" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="letters"><use href="#wordmark"/></clipPath>
+  </defs>
+  <style>
+    :root { --sea: #008274; --sky: #245bb0 }
+    .name { fill: #183650 }
+    .accent { fill: #087368 }
+    .tagline { fill: #344e64 }
+    @media (prefers-color-scheme: dark) {
+      :root { --sea: #51e8c4; --sky: #78b5ff }
+      .name { fill: #eef6ff }
+      .accent { fill: #71dfc7 }
+      .tagline { fill: #bed2e4 }
+    }
+    .underlay, .sweep { opacity: 0 }
+    @media (prefers-reduced-motion: no-preference) {
+      /* Offset the pivot slightly as the square widens to keep the title gap proportional. */
+      .plane {
+        transform-origin: 40px 40px;
+        animation: stack 6.4s cubic-bezier(.45,0,.18,1) infinite;
+      }
+      .underlay { animation: layers 6.4s ease-in-out infinite }
+      @keyframes stack {
+        0%, 10%, 77%, 100% { transform: translate(0,0) scale(1) rotate(0deg) }
+        34%, 48% { transform: translate(2.25px,var(--height)) scale(.825,.48) rotate(-45deg) }
+        57% { transform: translate(2.25px,var(--height)) scale(.825,.51) rotate(-45deg) }
+      }
+      @keyframes layers {
+        0%, 13%, 74%, 100% { opacity: 0 }
+        25%, 62% { opacity: 1 }
+      }
+
+      .sweep { animation: polish 4.7s cubic-bezier(.36,0,.32,1) infinite }
+      @keyframes polish {
+        0%, 7% { transform: translateX(0); opacity: 0 }
+        14%, 59% { opacity: .96 }
+        65%, 100% { transform: translateX(380px); opacity: 0 }
+      }
+
+      .tagline tspan { animation: emphasis 5.8s ease-in-out infinite }
+      .tagline tspan + tspan { animation-delay: -2.9s }
+      @keyframes emphasis {
+        0%, 52%, 100% { fill: inherit }
+        17%, 31% { fill: var(--sea) }
+      }
+    }
+  </style>
+  <g transform="translate(29.5 30) scale(1.22)">
+    <g class="underlay">
+      <use href="#sheet" class="plane" style="--height:21px" fill="#153a65"/>
+      <use href="#sheet" class="plane" style="--height:17px" fill="url(#foundation)" stroke="#82bafa" stroke-width=".8"/>
+      <use href="#sheet" class="plane" style="--height:5px" fill="#0a625f"/>
+      <use href="#sheet" class="plane" style="--height:1px" fill="url(#middle)" stroke="#8cf5dc" stroke-width=".8"/>
+    </g>
+    <use href="#sheet" class="plane" style="--height:-11px" y="2.6" fill="#122d46"/>
+    <g class="plane" style="--height:-15px">
+      <use href="#sheet" fill="#132c40"/>
+      <use href="#tiles"/>
+    </g>
+  </g>
+  <g transform="translate(2.5 0)" font-family="Segoe UI, Arial, sans-serif">
+    <text id="wordmark" x="144" y="83" font-family="Segoe UI, Arial, sans-serif" class="name" font-size="42" font-weight="700" letter-spacing="-1" textLength="264" lengthAdjust="spacingAndGlyphs">Tangram<tspan class="accent">Stack</tspan></text>
+    <g clip-path="url(#letters)">
+      <rect class="sweep" x="32" y="40" width="110" height="56" fill="url(#spectrum)"/>
+    </g>
+    <text x="146" y="113" class="tagline" textLength="262" lengthAdjust="spacingAndGlyphs" font-size="18.5" font-weight="500"><tspan>A small piece</tspan> <tspan>for complete systems.</tspan></text>
+  </g>
+</svg>
