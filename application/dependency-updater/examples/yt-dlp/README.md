@@ -1,4 +1,6 @@
-<h1><img src="assets/banner.svg" alt="yt-dlp Dependency Updater" width="100%"></h1>
+# Example · yt-dlp and its JavaScript helper
+
+Use this standalone version of the [Dependency Updater](../../) when you need YT-Duo’s size limit and solver checks.
 
 Update yt-dlp and its pinned JavaScript helper together, then reopen your Python app once. The update lives in a user cache and leaves the original Python installation intact.
 
@@ -34,4 +36,4 @@ This cache is shared by default. Change `cache()` to an app-specific path for se
 
 Run `python -m unittest -v` here for the [offline checks](test_downloader_updates.py). YT-Duo [checks while idle](https://github.com/4Raisan/YT-Duo/blob/85269718d55221f9e361a338d4db6d3baba8b93a/native/src/updater.rs), [stages the two wheels](https://github.com/4Raisan/YT-Duo/blob/85269718d55221f9e361a338d4db6d3baba8b93a/src/ytduo/downloader_updates.py) and [activates them in a new worker](https://github.com/4Raisan/YT-Duo/blob/85269718d55221f9e361a338d4db6d3baba8b93a/src/ytduo/native_worker.py). The script restart is TangramStack’s adaptation.
 
-Adapted from YT-Duo, copyright (c) 2026 Rashen Anupama (4Raisan). Keep the [MIT notice](../../LICENSE) when copying the code.
+Adapted from YT-Duo, copyright (c) 2026 Rashen Anupama (4Raisan). Keep the [MIT notice](../../../../LICENSE) when copying the code.
