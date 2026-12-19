@@ -11,11 +11,13 @@ TangramStack collects software and infrastructure from working projects so you c
 
 **[Repo Manager](skills/repo-manager/)** is a Codex skill for reviewing repositories, building animated README banners, packaging apps and preparing pull requests and releases. [Try a read-only audit](skills/repo-manager/README.md#try-a-read-only-audit) or browse [Skills](skills/).
 
-Nine more components are planned.
+**[GitHub Release Updater](application/github-updater/)** checks for a matching app build at launch and verifies the download before handing it to your app.
+
+Eight more components are planned.
 
 | Area | Not extracted yet |
 | --- | --- |
-| [Application](application/) | [GitHub updater](application/github-updater/) · [Download manager](application/download-manager/) |
+| [Application](application/) | [Download manager](application/download-manager/) |
 | [Backend](backend/) | [Authentication](backend/authentication/) · [Rate limiting](backend/rate-limiting/) |
 | [Infrastructure](infrastructure/) | [Terraform](infrastructure/terraform/) · [Networking](infrastructure/networking/) |
 | [Containers](containers/) | [Docker](containers/docker/) · [Compose](containers/compose/) |
@@ -25,7 +27,7 @@ Each component’s diagram belongs beside its implementation. [Architecture](arc
 
 ## What makes a piece reusable?
 
-Take the planned GitHub updater. If you were adding it to your app, a **complete** extraction would answer five questions.
+A **complete** extraction answers five questions. Here’s how they apply to the [GitHub Release Updater](application/github-updater/).
 
 - **Implementation** — Which files do I need?
 - **Architecture diagram** — Where does my app call the updater, and where does it contact GitHub?

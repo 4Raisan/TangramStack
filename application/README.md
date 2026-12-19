@@ -1,8 +1,9 @@
 # Application
 
-Application-level pieces: tools that sit close to a product workflow.
+## Complete
 
-Nothing in this folder is extracted yet.
+- [GitHub Release Updater](github-updater/) checks for a newer app build and stages a verified download.
 
-- [github-updater](github-updater/) — not extracted yet
-- [download-manager](download-manager/) — not extracted yet
+## Not extracted yet
+
+- [Download manager](download-manager/)
