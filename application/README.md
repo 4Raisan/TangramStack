@@ -1,4 +1,4 @@
-# Application
+<h1><img src="../assets/application.svg" width="100%" alt="Application"></h1>
 
 ## Complete
 

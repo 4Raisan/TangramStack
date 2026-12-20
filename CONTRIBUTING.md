@@ -21,6 +21,19 @@ A complete component answers five questions. Link to the relevant files from its
 
 Use **Not extracted yet** while the folder is reserved. Use **Partial** when real material is present but one or more items are missing. List those gaps in the component README. Use **Complete** only when all five are present.
 
+## Update a Repo Manager download
+
+Set the version once in [SKILL.md](skills/repo-manager/SKILL.md) when preparing a release. Use a version such as `1.4.0-rc.3` for a candidate or `1.4.0` for a stable release. From the repository root with Python 3.10+ and Git, run the following commands.
+
+```sh
+python tools/repo_manager_release.py --write
+python tools/repo_manager_release.py --build ../repo-manager-staging
+```
+
+The first command refreshes the marked download sections on all three pages. The second refuses stale links, packages the tracked skill files and button graphics, verifies the ZIP and writes `SHA256SUMS.txt`. Use a fresh staging directory for each build. Run the script without arguments for a read-only consistency check.
+
+Publication is separate. Use the printed tag for the release and attach the ZIP and checksum together. Verify both public links before announcing the release. Keep other TangramStack components independent of this version.
+
 ## Review and submit
 
 For documentation changes, follow the affected links from the rendered README and check filenames, capitalization and status against the files on disk. For code changes, include the checks you ran and any steps you could not verify. Leave sample infrastructure and placeholder implementations out of the change.

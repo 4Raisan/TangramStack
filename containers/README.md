@@ -1,4 +1,4 @@
-# Containers
+<h1><img src="../assets/containers.svg" width="100%" alt="Containers"></h1>
 
 Container pieces: image builds and Compose setups.
 

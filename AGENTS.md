@@ -9,6 +9,10 @@ TangramStack collects reusable software and infrastructure from working projects
 - Apply the [five completion checks](CONTRIBUTING.md#when-is-a-component-complete). For a partial extraction, name the missing items. Update the component, area and root READMEs together when status changes.
 - Preserve attribution. Keep credentials, private endpoints and source-project data out of the published files.
 
+## Banner style
+
+Use the approved glass SVG theme for all new or revised banners across TangramStack, including root, area and component READMEs. Use rounded translucent panels, transparent corners, subtle gradients, a gentle animated light sweep and a topic-specific icon. Check light and dark themes and disable motion for reduced-motion preferences. Follow application/github-updater/assets/banner.svg and application/dependency-updater/assets/banner.svg.
+
 ## Verify the change
 
 - For an extraction, follow its integration example outside the original project when possible. Report the command, observed result and anything still unverified. Distinguish evidence from the source project from checks run here.

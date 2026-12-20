@@ -1,4 +1,4 @@
-# Backend
+<h1><img src="../assets/backend.svg" width="100%" alt="Backend"></h1>
 
 Server-side pieces that more than one project can share.
 

@@ -1,21 +1,36 @@
-# Repo Manager
+<h1><img src="assets/banner.svg" width="100%" alt="Repo Manager"></h1>
 
-Repo Manager is a Codex skill for maintaining GitHub projects. Use it to audit a README, draw an architecture diagram, prepare a desktop build or follow an issue through review.
+Repo Manager is a Codex skill for reviewing repositories, designing README graphics, preparing builds and following pull requests.
 
-**1.4.0-rc.3** · Complete extraction based on the Repo Manager 1.3.0 skill used for TangramStack's README · [MIT license](LICENSE)
+## Download
+
+<!-- repo-manager:download -->
+
+<a href="https://github.com/4Raisan/TangramStack/releases/download/repo-manager-v1.4.0-rc.3/repo-manager-1.4.0-rc.3.zip"><img src="assets/download.svg" width="280" alt="Download Repo Manager 1.4.0-rc.3 ZIP"></a>
+
+**Version 1.4.0-rc.3** · Release candidate · Windows, macOS and Linux · [SHA-256](https://github.com/4Raisan/TangramStack/releases/download/repo-manager-v1.4.0-rc.3/SHA256SUMS.txt) · [MIT license](LICENSE)
+
+Choose **`repo-manager-1.4.0-rc.3.zip`**. It contains the complete skill. GitHub’s **Source code** archives contain all of TangramStack.
+
+<!-- /repo-manager:download -->
+
+## Install in your project
+
+1. Open the project folder that contains your README. Create `.agents/skills/` there if needed.
+2. Open the ZIP and copy the **`repo-manager`** folder into `.agents/skills/`. Keep its references and assets together.
+3. Check that the file is at `.agents/skills/repo-manager/SKILL.md`. If you see two nested `repo-manager` folders, move the inner one up a level.
 
 ## Try a read-only audit
 
-1. Use a project with a README and a Codex installation that supports skills. Copy this whole `repo-manager` directory into the project's `.agents/skills/` directory. Check that `.agents/skills/repo-manager/SKILL.md` exists. For a ZIP, extract it into `.agents/skills/`. Keep one `repo-manager/` level. If you have a user-level copy, check which path Codex selects.
-2. Open a fresh Codex session in that project. Select `$repo-manager` from the skills menu and enter this request.
+Open a fresh Codex session in that project. Select `$repo-manager` from the skills menu. If you have another copy installed, check which path Codex selects.
 
-   ```text
-   $repo-manager Audit the local README against the files in this checkout.
-   Report up to three issues with file references and suggested fixes.
-   Keep the review read-only and offline.
-   ```
+```text
+$repo-manager Audit the local README against the files in this checkout.
+Report up to three issues with file references and suggested fixes.
+Keep the review read-only and offline.
+```
 
-3. Expect findings tied to local files or a report that no issues were found. Check that the audit left the worktree unchanged. A local review cannot establish the status of a published release or CI run.
+Expect findings tied to local files or a report that no issues were found. Check that the audit left the worktree unchanged. A local review cannot establish the status of a published release or CI run.
 
 ## How it works
 
@@ -41,9 +56,9 @@ When a new build is ready, keep one local rollback version. For example, after v
 
 The [rotation procedure](references/releases.md#universal-trash) covers downloads, their README and checksums. It leaves application data and GitHub Releases alone. Codex follows it during release work. There is no background deletion service.
 
-## Try the banner
+## Try the sample banner
 
-Open [tangram-preview.html](assets/tangram-preview.html) locally after extraction. Keep both SVGs beside it. The transparent banner displays at **506 × 184 CSS pixels** and scales down on narrow screens. The gap between the mark and title is about **24 px at rest** and **11 px at full tilt**.
+Open [tangram-preview.html](assets/tangram-preview.html) locally after extraction. Keep both SVGs beside it. The original TangramStack sample banner displays at **506 × 184 CSS pixels** and scales down on narrow screens. The gap between the mark and title is about **24 px at rest** and **11 px at full tilt**.
 
 | Element | Motion | Cycle |
 | --- | --- | --- |

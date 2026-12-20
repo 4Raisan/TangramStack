@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 320 52" role="img" aria-labelledby="title">
+  <title id="title">Download Repo Manager ZIP</title>
+  <rect x=".5" y=".5" width="319" height="51" rx="10" fill="#1a7f37" stroke="#116329"/>
+  <path d="M26 14V30M19 23L26 30 33 23M15 31V37H37V31" fill="none" stroke="white" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="white" font-family="Segoe UI,Arial,sans-serif" font-weight="600">
+    <text x="49" y="32" font-size="17" textLength="199" lengthAdjust="spacingAndGlyphs">Download Repo Manager</text>
+    <path d="M263 13V39" stroke="white" stroke-opacity=".42"/>
+    <text x="277" y="32" font-size="16">ZIP</text>
+  </g>
+</svg>

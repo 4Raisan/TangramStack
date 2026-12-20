@@ -1,7 +1,7 @@
 <h1 align="center">
   <picture>
     <source media="(prefers-reduced-motion: no-preference)" srcset="assets/tangram-assembly.svg">
-    <img src="assets/tangram-static.svg" width="506" alt="TangramStack — A small piece for complete systems.">
+    <img src="assets/tangram-static.svg" width="100%" alt="TangramStack — A small piece for complete systems.">
   </picture>
 </h1>
 
@@ -9,13 +9,25 @@ TangramStack collects software and infrastructure from working projects so you c
 
 ## Component catalog
 
-**[Repo Manager](skills/repo-manager/)** is a Codex skill for reviewing repositories, building animated README banners, packaging apps and preparing pull requests and releases. [Try a read-only audit](skills/repo-manager/README.md#try-a-read-only-audit) or browse [Skills](skills/).
+### [Repo Manager](skills/repo-manager/)
+
+Review repositories, design README banners and prepare releases with this Codex skill.
+
+<!-- repo-manager:download -->
+
+<a href="https://github.com/4Raisan/TangramStack/releases/download/repo-manager-v1.4.0-rc.3/repo-manager-1.4.0-rc.3.zip"><img src="skills/repo-manager/assets/download.svg" width="280" alt="Download Repo Manager 1.4.0-rc.3 ZIP"></a>
+
+**1.4.0-rc.3** · Release candidate · [Install Repo Manager](skills/repo-manager/README.md#install-in-your-project) · [Try an audit](skills/repo-manager/README.md#try-a-read-only-audit)
+
+<!-- /repo-manager:download -->
+
+### [Application](application/)
 
 **[GitHub Release Updater](application/github-updater/)** checks for a matching app build at launch and verifies the download before handing it to your app.
 
 **[Dependency Updater](application/dependency-updater/)** checks Python packages you choose, tests updates in a separate process and reopens your app once.
 
-Eight more components are planned.
+### Planned components
 
 | Area | Not extracted yet |
 | --- | --- |

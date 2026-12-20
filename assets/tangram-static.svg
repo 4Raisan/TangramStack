@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="506" height="184" viewBox="0 0 440 160" role="img" aria-labelledby="name detail">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 208" role="img" aria-labelledby="name detail">
   <title id="name">TangramStack — A small piece for complete systems.</title>
   <desc id="detail">Seven fitted navy, teal and orange tangram pieces form a square.</desc>
   <!-- Mark adapted from https://github.com/4Raisan/TangramStack/blob/main/logo.svg
@@ -24,6 +24,34 @@ LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
   -->
+  <defs>
+    <style>
+      .title {fill:#17212d} .ink {color:#006d65} .base {fill:#fbfcff;fill-opacity:.58}
+      @media (prefers-color-scheme:dark) {
+        .title {fill:#f5f7fb} .ink {color:#77edce} .base {fill:#171c25;fill-opacity:.62}
+      }
+    </style>
+    <clipPath id="panel"><rect x="2" y="2" width="1076" height="204" rx="40"/></clipPath>
+    <radialGradient id="glow-a"><stop stop-color="#16b9a0" stop-opacity=".38"/><stop offset="1" stop-color="#16b9a0" stop-opacity="0"/></radialGradient>
+    <radialGradient id="glow-b"><stop stop-color="#398af6" stop-opacity=".32"/><stop offset="1" stop-color="#398af6" stop-opacity="0"/></radialGradient>
+    <linearGradient id="edge" x2="1" y2="1">
+      <stop stop-color="#16b9a0" stop-opacity=".65"/><stop offset=".42" stop-color="#8e9baa" stop-opacity=".22"/>
+      <stop offset=".76" stop-color="#398af6" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity=".65"/>
+    </linearGradient>
+    <linearGradient id="glint"><stop stop-color="white" stop-opacity="0"/><stop offset=".55" stop-color="white" stop-opacity=".16"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+  </defs>
+  <g clip-path="url(#panel)">
+    <path class="base" d="M0 0H1080V208H0Z"/>
+    <ellipse fill="url(#glow-a)" cx="65" cy="-105" rx="505" ry="258"/>
+    <ellipse fill="url(#glow-b)" cx="835" cy="245" rx="430" ry="245"/>
+    <ellipse fill="url(#glow-a)" cx="1000" cy="10" rx="245" ry="223"/>
+    <g fill="none" stroke="url(#edge)" stroke-width="1.6">
+      <circle cx="938" cy="104" r="109"/><circle cx="938" cy="104" r="142" opacity=".56"/>
+      <circle cx="938" cy="104" r="179" opacity=".35"/>
+    </g>
+    <circle cx="938" cy="104" r="81" fill="white" fill-opacity=".1" stroke="#fff" stroke-opacity=".48" stroke-width="2"/>
+  </g>
+  <rect x="2" y="2" width="1076" height="204" rx="40" fill="none" stroke="url(#edge)" stroke-width="2"/>
   <defs>
     <linearGradient id="blue" x2=".7" y2="1">
       <stop stop-color="#86beed"/><stop offset=".54" stop-color="#4680b6"/><stop offset="1" stop-color="#2e5984"/>
@@ -65,14 +93,14 @@ SOFTWARE.
       .tagline { fill: #bed2e4 }
     }
   </style>
-  <g transform="translate(29.5 30) scale(1.22)">
+  <g transform="translate(886 52) scale(1.3)">
     <use href="#sheet" y="2.6" fill="#122d46"/>
     <g>
       <use href="#sheet" fill="#132c40"/>
       <use href="#tiles"/>
     </g>
   </g>
-  <g transform="translate(2.5 0)" font-family="Segoe UI, Arial, sans-serif">
+  <g transform="translate(-178 -26) scale(1.58)" font-family="Segoe UI, Arial, sans-serif">
     <text id="wordmark" x="144" y="83" font-family="Segoe UI, Arial, sans-serif" class="name" font-size="42" font-weight="700" letter-spacing="-1" textLength="264" lengthAdjust="spacingAndGlyphs">Tangram<tspan class="accent">Stack</tspan></text>
     <text x="146" y="113" class="tagline" textLength="262" lengthAdjust="spacingAndGlyphs" font-size="18.5" font-weight="500"><tspan>A small piece</tspan> <tspan>for complete systems.</tspan></text>
   </g>

@@ -1,4 +1,4 @@
-# Infrastructure
+<h1><img src="../assets/infrastructure.svg" width="100%" alt="Infrastructure"></h1>
 
 Infrastructure pieces, including Terraform and networking.
 

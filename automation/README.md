@@ -1,4 +1,4 @@
-# Automation
+<h1><img src="../assets/automation.svg" width="100%" alt="Automation"></h1>
 
 Automation pieces, including continuous integration and delivery.
 
