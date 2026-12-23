@@ -21,6 +21,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Keep Windows On Screen](window-position/) | YT-Duo | Clamp placement after a panel expands and preserve negative coordinates on displays left of the primary. |
 | [Windows Filename Cleaner](windows-filename/) | YT-Duo | Remove illegal characters, guard device names and truncate a title while preserving its extension. |
 | [Collision-Free Output](unique-output/) | YT-Duo | Choose a free filename when an earlier download already uses the requested name. |
+| [Transfer Progress](transfer-progress/) | YT-Duo | Combine cumulative stream counts into one byte total and track unknown sizes. |
 
 ## Not extracted yet
 
