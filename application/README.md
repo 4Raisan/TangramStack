@@ -7,6 +7,12 @@
 
 Use either module independently. To follow YT-Duo’s order, check the app release first and run the dependency check when the result is `current` or `unpublished`. Run both before starting downloads.
 
+## More components
+
+| Component | Original project | Purpose |
+| --- | --- | --- |
+| [JSON and Form Client](api-client/) | Luxora | Attach bearer credentials and caller headers, serialize JSON and let the browser set multipart boundaries. |
+
 ## Not extracted yet
 
 - [Download manager](download-manager/)
