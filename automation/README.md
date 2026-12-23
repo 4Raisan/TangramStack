@@ -7,3 +7,4 @@
 | [Migrate Before Startup](migrate-before-start/) | Luxora | Start a service only after the migration command succeeds. |
 | [Pending Migration Runner](prisma-deploy/) | Luxora | Apply committed migrations with the project’s installed Prisma CLI. |
 | [Cloudflare Worker Deployment](ci-cd/) | RaisanWall | Test and build on GitHub Actions, then deploy a Worker on main outside pull requests. |
+| [Python Environment Preflight](python-preflight/) | PyPack | Detect OS-managed Python installations and read-only package directories. |
