@@ -33,7 +33,7 @@ Review repositories, design README banners and prepare releases with this Codex 
 
 **[Backend](backend/)** · [Live Session Verifier](backend/authentication/) · [Shared Request Limiter](backend/rate-limiting/) · [Payment Status Recheck](backend/payment-recheck/) · [Upload Type Check](backend/upload-type/)
 
-**[Automation](automation/)** · [Migrate Before Startup](automation/migrate-before-start/) · [Pending Migration Runner](automation/prisma-deploy/)
+**[Automation](automation/)** · [Migrate Before Startup](automation/migrate-before-start/) · [Pending Migration Runner](automation/prisma-deploy/) · [Cloudflare Worker Deployment](automation/ci-cd/)
 
 ### Planned components
 
@@ -42,7 +42,6 @@ Review repositories, design README banners and prepare releases with this Codex 
 | [Application](application/) | [Download manager](application/download-manager/) |
 | [Infrastructure](infrastructure/) | [Terraform](infrastructure/terraform/) · [Networking](infrastructure/networking/) |
 | [Containers](containers/) | [Docker](containers/docker/) · [Compose](containers/compose/) |
-| [Automation](automation/) | [CI/CD](automation/ci-cd/) |
 
 Each component’s diagram belongs beside its implementation. [Architecture](architecture/) is reserved for notes and diagrams that span multiple components.
 
