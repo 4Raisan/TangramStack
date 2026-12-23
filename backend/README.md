@@ -8,3 +8,4 @@
 | [Shared Request Limiter](rate-limiting/) | Luxora | Limit requests by key with a bounded local map or a shared counter. |
 | [Payment Status Recheck](payment-recheck/) | Luxora | Compare a stored order with a fresh status lookup from your payment provider. |
 | [Upload Type Check](upload-type/) | Luxora | Match file signatures against a permitted type and the declared MIME type. |
+| [Expired Content Archiver](expired-content/) | RaisanWall | Archive expired rows after a configurable grace period, defaulting to 72 hours. |
