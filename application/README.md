@@ -19,6 +19,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Window Controls](window-controls/) | YT-Duo | Connect title bar buttons to host commands and block closing during active work. |
 | [GitHub Footer Links](github-footer/) | YT-Duo | Place a star link and latest-release link together in the footer. |
 | [Keep Windows On Screen](window-position/) | YT-Duo | Clamp placement after a panel expands and preserve negative coordinates on displays left of the primary. |
+| [Windows Filename Cleaner](windows-filename/) | YT-Duo | Remove illegal characters, guard device names and truncate a title while preserving its extension. |
 
 ## Not extracted yet
 

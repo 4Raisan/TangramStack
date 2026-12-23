@@ -29,7 +29,7 @@ Review repositories, design README banners and prepare releases with this Codex 
 
 ### Reusable components by area
 
-**[Application](application/)** · [JSON and Form Client](application/api-client/) · [Meeting Window Filter](application/meeting-window/) · [Window Capture Fallback](application/window-capture/) · [DPI-Aware Window Sizing](application/dpi-sizing/) · [Bounded Activity Log](application/activity-log/) · [Window Controls](application/window-controls/) · [GitHub Footer Links](application/github-footer/) · [Keep Windows On Screen](application/window-position/)
+**[Application](application/)** · [JSON and Form Client](application/api-client/) · [Meeting Window Filter](application/meeting-window/) · [Window Capture Fallback](application/window-capture/) · [DPI-Aware Window Sizing](application/dpi-sizing/) · [Bounded Activity Log](application/activity-log/) · [Window Controls](application/window-controls/) · [GitHub Footer Links](application/github-footer/) · [Keep Windows On Screen](application/window-position/) · [Windows Filename Cleaner](application/windows-filename/)
 
 **[Backend](backend/)** · [Live Session Verifier](backend/authentication/) · [Shared Request Limiter](backend/rate-limiting/) · [Payment Status Recheck](backend/payment-recheck/) · [Upload Type Check](backend/upload-type/) · [Expired Content Archiver](backend/expired-content/)
 
