@@ -27,6 +27,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Layout Collision Audit](layout-audit/) | LearningEdge | Report boxes outside the frame and overlapping pairs, including captions passed as boxes. |
 | [Client Route Matcher](route-matcher/) | CodeWeb | Compare client paths with parameterized server routes. |
 | [Small-Screen Recovery](workspace-recovery/) | NetCroc | Recheck the available workspace and shrink minimum dimensions or move the window back after display changes. |
+| [Counter Reset Detector](counter-rates/) | NetCroc | Calculate rates from deltas and elapsed time. |
 
 ## Not extracted yet
 
