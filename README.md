@@ -33,7 +33,7 @@ Review repositories, design README banners and prepare releases with this Codex 
 
 **[Backend](backend/)** · [Live Session Verifier](backend/authentication/) · [Shared Request Limiter](backend/rate-limiting/) · [Payment Status Recheck](backend/payment-recheck/) · [Upload Type Check](backend/upload-type/) · [Expired Content Archiver](backend/expired-content/) · [Stored Upload Verifier](backend/stored-upload/) · [GitHub Ownership Check](backend/github-ownership/) · [Bounded API Cache](backend/bounded-cache/) · [Message Size Guard](backend/frame-limit/) · [Authenticated Create Endpoint](backend/create-endpoint/)
 
-**[Automation](automation/)** · [Migrate Before Startup](automation/migrate-before-start/) · [Pending Migration Runner](automation/prisma-deploy/) · [Cloudflare Worker Deployment](automation/ci-cd/) · [Python Environment Preflight](automation/python-preflight/) · [Worker Watchdog](automation/worker-watchdog/) · [Bounded Output Collector](automation/output-collector/) · [Configuration Rollback](automation/rollback-watchdog/) · [Multi-File Publish Recovery](automation/publish-recovery/)
+**[Automation](automation/)** · [Migrate Before Startup](automation/migrate-before-start/) · [Pending Migration Runner](automation/prisma-deploy/) · [Cloudflare Worker Deployment](automation/ci-cd/) · [Python Environment Preflight](automation/python-preflight/) · [Worker Watchdog](automation/worker-watchdog/) · [Bounded Output Collector](automation/output-collector/) · [Configuration Rollback](automation/rollback-watchdog/) · [Multi-File Publish Recovery](automation/publish-recovery/) · [Log Retention Planner](automation/log-retention/)
 
 ### Planned components
 

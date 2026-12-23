@@ -12,3 +12,4 @@
 | [Bounded Output Collector](output-collector/) | J.E.A.N. | Keep only a capped prefix with a truncation marker while continuing to drain the child process pipe. |
 | [Configuration Rollback](rollback-watchdog/) | NetCroc | Restore a pending configuration after timeout only if its transaction still owns the change. |
 | [Multi-File Publish Recovery](publish-recovery/) | 4Raisan | Restore a journaled snapshot after an interrupted update before trying the next group of generated files. |
+| [Log Retention Planner](log-retention/) | J.E.A.N. | Select old logs by age and count before deleting anything. |
