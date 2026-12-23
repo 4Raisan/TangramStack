@@ -12,6 +12,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | Component | Original project | Purpose |
 | --- | --- | --- |
 | [JSON and Form Client](api-client/) | Luxora | Attach bearer credentials and caller headers, serialize JSON and let the browser set multipart boundaries. |
+| [Meeting Window Filter](meeting-window/) | Hannah | Filter candidate meeting windows by process, size and title before showing a preview. |
 
 ## Not extracted yet
 
