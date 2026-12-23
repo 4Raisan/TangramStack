@@ -33,6 +33,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [HTTP Byte-Range Reader](byte-range/) | YT-Duo | Fetch a limited region of a remote file so a parser can inspect it without a full download. |
 | [Fuzzy Name Search](fuzzy-search/) | PyPack | Rank approximate package names alongside direct search matches. |
 | [Uniform Frame Detector](uniform-frame/) | Hannah | Sample a 20 × 20 grid to reject flat frames. |
+| [Repository Card Formatter](repository-card/) | YakKeeper | Derive bounded display fields and a fallback description from authoritative GitHub data. |
 
 ## Not extracted yet
 
