@@ -9,3 +9,4 @@
 | [Cloudflare Worker Deployment](ci-cd/) | RaisanWall | Test and build on GitHub Actions, then deploy a Worker on main outside pull requests. |
 | [Python Environment Preflight](python-preflight/) | PyPack | Detect OS-managed Python installations and read-only package directories. |
 | [Worker Watchdog](worker-watchdog/) | J.E.A.N. | Combine cancellation, a deadline and inactivity into a reason for stopping or continuing a worker. |
+| [Bounded Output Collector](output-collector/) | J.E.A.N. | Keep only a capped prefix with a truncation marker while continuing to drain the child process pipe. |
