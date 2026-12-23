@@ -15,6 +15,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Meeting Window Filter](meeting-window/) | Hannah | Filter candidate meeting windows by process, size and title before showing a preview. |
 | [Window Capture Fallback](window-capture/) | Hannah | Try isolated capture providers in order for the same selected window. |
 | [DPI-Aware Window Sizing](dpi-sizing/) | Hannah | Clamp compact and expanded client dimensions against the current screen work area using device DPI. |
+| [Bounded Activity Log](activity-log/) | Hannah | Store a bounded history of timestamped messages and notify the UI after writing. |
 
 ## Not extracted yet
 
