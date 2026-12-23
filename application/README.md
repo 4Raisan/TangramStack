@@ -22,6 +22,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Windows Filename Cleaner](windows-filename/) | YT-Duo | Remove illegal characters, guard device names and truncate a title while preserving its extension. |
 | [Collision-Free Output](unique-output/) | YT-Duo | Choose a free filename when an earlier download already uses the requested name. |
 | [Transfer Progress](transfer-progress/) | YT-Duo | Combine cumulative stream counts into one byte total and track unknown sizes. |
+| [Latest Request Wins](latest-request/) | YakKeeper | Ignore stale responses using a unique ticket for each new request. |
 
 ## Not extracted yet
 
