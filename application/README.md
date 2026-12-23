@@ -24,6 +24,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Transfer Progress](transfer-progress/) | YT-Duo | Combine cumulative stream counts into one byte total and track unknown sizes. |
 | [Latest Request Wins](latest-request/) | YakKeeper | Ignore stale responses using a unique ticket for each new request. |
 | [Electron Sender Gate](electron-sender/) | OmniView | Restrict a privileged Electron handler to the expected window, frame and URL. |
+| [Layout Collision Audit](layout-audit/) | LearningEdge | Report boxes outside the frame and overlapping pairs, including captions passed as boxes. |
 
 ## Not extracted yet
 
