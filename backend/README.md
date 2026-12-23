@@ -12,3 +12,4 @@
 | [Stored Upload Verifier](stored-upload/) | Quick-Drop-11 | Verify the stored object’s key, reported type, byte count and digest before accepting it. |
 | [GitHub Ownership Check](github-ownership/) | YakKeeper | Fetch fresh repository metadata by ID and check public visibility and ownership against the connected GitHub identity. |
 | [Bounded API Cache](bounded-cache/) | YakKeeper | Cache asynchronous lookups with expiry, explicit refresh and a fixed capacity. |
+| [Message Size Guard](frame-limit/) | J.E.A.N. | Cap each newline-delimited message independently, even when a read contains several frames. |
