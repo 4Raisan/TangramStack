@@ -23,6 +23,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Collision-Free Output](unique-output/) | YT-Duo | Choose a free filename when an earlier download already uses the requested name. |
 | [Transfer Progress](transfer-progress/) | YT-Duo | Combine cumulative stream counts into one byte total and track unknown sizes. |
 | [Latest Request Wins](latest-request/) | YakKeeper | Ignore stale responses using a unique ticket for each new request. |
+| [Electron Sender Gate](electron-sender/) | OmniView | Restrict a privileged Electron handler to the expected window, frame and URL. |
 
 ## Not extracted yet
 
