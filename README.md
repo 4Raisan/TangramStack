@@ -31,7 +31,7 @@ Review repositories, design README banners and prepare releases with this Codex 
 
 **[Application](application/)** · [JSON and Form Client](application/api-client/) · [Meeting Window Filter](application/meeting-window/) · [Window Capture Fallback](application/window-capture/) · [DPI-Aware Window Sizing](application/dpi-sizing/) · [Bounded Activity Log](application/activity-log/) · [Window Controls](application/window-controls/) · [GitHub Footer Links](application/github-footer/) · [Keep Windows On Screen](application/window-position/) · [Windows Filename Cleaner](application/windows-filename/) · [Collision-Free Output](application/unique-output/) · [Transfer Progress](application/transfer-progress/)
 
-**[Backend](backend/)** · [Live Session Verifier](backend/authentication/) · [Shared Request Limiter](backend/rate-limiting/) · [Payment Status Recheck](backend/payment-recheck/) · [Upload Type Check](backend/upload-type/) · [Expired Content Archiver](backend/expired-content/) · [Stored Upload Verifier](backend/stored-upload/)
+**[Backend](backend/)** · [Live Session Verifier](backend/authentication/) · [Shared Request Limiter](backend/rate-limiting/) · [Payment Status Recheck](backend/payment-recheck/) · [Upload Type Check](backend/upload-type/) · [Expired Content Archiver](backend/expired-content/) · [Stored Upload Verifier](backend/stored-upload/) · [GitHub Ownership Check](backend/github-ownership/)
 
 **[Automation](automation/)** · [Migrate Before Startup](automation/migrate-before-start/) · [Pending Migration Runner](automation/prisma-deploy/) · [Cloudflare Worker Deployment](automation/ci-cd/)
 
