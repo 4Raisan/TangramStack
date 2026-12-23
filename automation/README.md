@@ -1,7 +1,11 @@
 <h1><img src="../assets/automation.svg" width="100%" alt="Automation"></h1>
 
-Automation pieces, including continuous integration and delivery.
+## Complete
 
-Nothing in this folder is extracted yet. No workflow has been added.
+| Component | Original project | Purpose |
+| --- | --- | --- |
+| [Migrate Before Startup](migrate-before-start/) | Luxora | Start a service only after the migration command succeeds. |
 
-- [ci-cd](ci-cd/) — not extracted yet
+## Not extracted yet
+
+- [CI/CD](ci-cd/)
