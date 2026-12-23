@@ -29,7 +29,7 @@ Review repositories, design README banners and prepare releases with this Codex 
 
 ### Reusable components by area
 
-**[Backend](backend/)** · [Live Session Verifier](backend/authentication/) · [Shared Request Limiter](backend/rate-limiting/) · [Payment Status Recheck](backend/payment-recheck/)
+**[Backend](backend/)** · [Live Session Verifier](backend/authentication/) · [Shared Request Limiter](backend/rate-limiting/) · [Payment Status Recheck](backend/payment-recheck/) · [Upload Type Check](backend/upload-type/)
 
 ### Planned components
 
