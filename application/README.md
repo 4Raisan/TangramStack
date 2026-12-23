@@ -34,6 +34,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Fuzzy Name Search](fuzzy-search/) | PyPack | Rank approximate package names alongside direct search matches. |
 | [Uniform Frame Detector](uniform-frame/) | Hannah | Sample a 20 × 20 grid to reject flat frames. |
 | [Repository Card Formatter](repository-card/) | YakKeeper | Derive bounded display fields and a fallback description from authoritative GitHub data. |
+| [Parent Monitor Centering](dialog-centering/) | NetCroc | Center a dialog on the monitor containing its parent and reduce its minimum size if space is limited. |
 
 ## Not extracted yet
 
