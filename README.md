@@ -29,14 +29,13 @@ Review repositories, design README banners and prepare releases with this Codex 
 
 ### Reusable components by area
 
-**[Backend](backend/)** · [Live Session Verifier](backend/authentication/)
+**[Backend](backend/)** · [Live Session Verifier](backend/authentication/) · [Shared Request Limiter](backend/rate-limiting/)
 
 ### Planned components
 
 | Area | Not extracted yet |
 | --- | --- |
 | [Application](application/) | [Download manager](application/download-manager/) |
-| [Backend](backend/) | [Rate limiting](backend/rate-limiting/) |
 | [Infrastructure](infrastructure/) | [Terraform](infrastructure/terraform/) · [Networking](infrastructure/networking/) |
 | [Containers](containers/) | [Docker](containers/docker/) · [Compose](containers/compose/) |
 | [Automation](automation/) | [CI/CD](automation/ci-cd/) |

@@ -5,7 +5,4 @@
 | Component | Original project | Purpose |
 | --- | --- | --- |
 | [Live Session Verifier](authentication/) | Luxora | Verify the token, reload the account and reject inactive users or an old token version. |
-
-## Not extracted yet
-
-- [Rate limiting](rate-limiting/)
+| [Shared Request Limiter](rate-limiting/) | Luxora | Limit requests by key with a bounded local map or a shared counter. |
