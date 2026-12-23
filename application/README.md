@@ -28,6 +28,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Client Route Matcher](route-matcher/) | CodeWeb | Compare client paths with parameterized server routes. |
 | [Small-Screen Recovery](workspace-recovery/) | NetCroc | Recheck the available workspace and shrink minimum dimensions or move the window back after display changes. |
 | [Counter Reset Detector](counter-rates/) | NetCroc | Calculate rates from deltas and elapsed time. |
+| [CSV Formula Guard](csv-cell/) | NetCroc | Prefix formula-like spreadsheet labels even when whitespace or control characters precede the formula. |
 
 ## Not extracted yet
 
