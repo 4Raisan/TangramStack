@@ -26,6 +26,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Electron Sender Gate](electron-sender/) | OmniView | Restrict a privileged Electron handler to the expected window, frame and URL. |
 | [Layout Collision Audit](layout-audit/) | LearningEdge | Report boxes outside the frame and overlapping pairs, including captions passed as boxes. |
 | [Client Route Matcher](route-matcher/) | CodeWeb | Compare client paths with parameterized server routes. |
+| [Small-Screen Recovery](workspace-recovery/) | NetCroc | Recheck the available workspace and shrink minimum dimensions or move the window back after display changes. |
 
 ## Not extracted yet
 
