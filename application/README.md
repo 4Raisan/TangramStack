@@ -16,6 +16,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Window Capture Fallback](window-capture/) | Hannah | Try isolated capture providers in order for the same selected window. |
 | [DPI-Aware Window Sizing](dpi-sizing/) | Hannah | Clamp compact and expanded client dimensions against the current screen work area using device DPI. |
 | [Bounded Activity Log](activity-log/) | Hannah | Store a bounded history of timestamped messages and notify the UI after writing. |
+| [Window Controls](window-controls/) | YT-Duo | Connect title bar buttons to host commands and block closing during active work. |
 
 ## Not extracted yet
 
