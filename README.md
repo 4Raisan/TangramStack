@@ -27,12 +27,16 @@ Review repositories, design README banners and prepare releases with this Codex 
 
 **[Dependency Updater](application/dependency-updater/)** checks Python packages you choose, tests updates in a separate process and reopens your app once.
 
+### Reusable components by area
+
+**[Backend](backend/)** · [Live Session Verifier](backend/authentication/)
+
 ### Planned components
 
 | Area | Not extracted yet |
 | --- | --- |
 | [Application](application/) | [Download manager](application/download-manager/) |
-| [Backend](backend/) | [Authentication](backend/authentication/) · [Rate limiting](backend/rate-limiting/) |
+| [Backend](backend/) | [Rate limiting](backend/rate-limiting/) |
 | [Infrastructure](infrastructure/) | [Terraform](infrastructure/terraform/) · [Networking](infrastructure/networking/) |
 | [Containers](containers/) | [Docker](containers/docker/) · [Compose](containers/compose/) |
 | [Automation](automation/) | [CI/CD](automation/ci-cd/) |

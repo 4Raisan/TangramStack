@@ -1,8 +1,11 @@
 <h1><img src="../assets/backend.svg" width="100%" alt="Backend"></h1>
 
-Server-side pieces that more than one project can share.
+## Complete
 
-Nothing in this folder is extracted yet.
+| Component | Original project | Purpose |
+| --- | --- | --- |
+| [Live Session Verifier](authentication/) | Luxora | Verify the token, reload the account and reject inactive users or an old token version. |
 
-- [authentication](authentication/) — not extracted yet
-- [rate-limiting](rate-limiting/) — not extracted yet
+## Not extracted yet
+
+- [Rate limiting](rate-limiting/)
