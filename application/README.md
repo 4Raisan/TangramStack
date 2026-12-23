@@ -31,6 +31,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [CSV Formula Guard](csv-cell/) | NetCroc | Prefix formula-like spreadsheet labels even when whitespace or control characters precede the formula. |
 | [OCR Image Sizing](ocr-sizing/) | Hannah | Scale a bitmap to the Windows OCR dimension limit before recognition. |
 | [HTTP Byte-Range Reader](byte-range/) | YT-Duo | Fetch a limited region of a remote file so a parser can inspect it without a full download. |
+| [Fuzzy Name Search](fuzzy-search/) | PyPack | Rank approximate package names alongside direct search matches. |
 
 ## Not extracted yet
 
