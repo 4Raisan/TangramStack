@@ -33,7 +33,7 @@ Review repositories, design README banners and prepare releases with this Codex 
 
 **[Backend](backend/)** · [Live Session Verifier](backend/authentication/) · [Shared Request Limiter](backend/rate-limiting/) · [Payment Status Recheck](backend/payment-recheck/) · [Upload Type Check](backend/upload-type/) · [Expired Content Archiver](backend/expired-content/) · [Stored Upload Verifier](backend/stored-upload/) · [GitHub Ownership Check](backend/github-ownership/) · [Bounded API Cache](backend/bounded-cache/) · [Message Size Guard](backend/frame-limit/)
 
-**[Automation](automation/)** · [Migrate Before Startup](automation/migrate-before-start/) · [Pending Migration Runner](automation/prisma-deploy/) · [Cloudflare Worker Deployment](automation/ci-cd/) · [Python Environment Preflight](automation/python-preflight/)
+**[Automation](automation/)** · [Migrate Before Startup](automation/migrate-before-start/) · [Pending Migration Runner](automation/prisma-deploy/) · [Cloudflare Worker Deployment](automation/ci-cd/) · [Python Environment Preflight](automation/python-preflight/) · [Worker Watchdog](automation/worker-watchdog/)
 
 ### Planned components
 

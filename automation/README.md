@@ -8,3 +8,4 @@
 | [Pending Migration Runner](prisma-deploy/) | Luxora | Apply committed migrations with the project’s installed Prisma CLI. |
 | [Cloudflare Worker Deployment](ci-cd/) | RaisanWall | Test and build on GitHub Actions, then deploy a Worker on main outside pull requests. |
 | [Python Environment Preflight](python-preflight/) | PyPack | Detect OS-managed Python installations and read-only package directories. |
+| [Worker Watchdog](worker-watchdog/) | J.E.A.N. | Combine cancellation, a deadline and inactivity into a reason for stopping or continuing a worker. |
