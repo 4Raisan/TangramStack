@@ -17,6 +17,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [DPI-Aware Window Sizing](dpi-sizing/) | Hannah | Clamp compact and expanded client dimensions against the current screen work area using device DPI. |
 | [Bounded Activity Log](activity-log/) | Hannah | Store a bounded history of timestamped messages and notify the UI after writing. |
 | [Window Controls](window-controls/) | YT-Duo | Connect title bar buttons to host commands and block closing during active work. |
+| [GitHub Footer Links](github-footer/) | YT-Duo | Place a star link and latest-release link together in the footer. |
 
 ## Not extracted yet
 
