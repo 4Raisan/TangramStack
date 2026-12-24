@@ -51,6 +51,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Thumbnail Refresh](thumbnail-refresh/) | Hannah | Refresh source thumbnails in the background and discard results from an older selection generation. |
 | [OCR Retry Crop](ocr-retry-crop/) | Hannah | Crop and enlarge the lower portion of a frame for a second read of small text. |
 | [Single Instance Signal](instance-signal/) | Hannah | Use a named mutex and show signal to bring the existing window back when launched again. |
+| [Windows Title Bar Palette](window-palette/) | Hannah | Apply title bar appearance through Windows DWM alongside the app palette. |
 
 ## Not extracted yet
 
