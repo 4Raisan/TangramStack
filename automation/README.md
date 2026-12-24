@@ -15,3 +15,4 @@
 | [Log Retention Planner](log-retention/) | J.E.A.N. | Select old logs by age and count before deleting anything. |
 | [Direct Migration Connection](direct-connection/) | Luxora | Use an explicit direct URL or derive one from the Neon pooler hostname for migration locks. |
 | [Legacy Schema Repair](schema-repair/) | Luxora | Add a missing version column only if absent after checking the baseline. |
+| [Changed-File Test Planner](test-planner/) | Luxora | Classify changed paths into CI suites and expand coverage for structural changes. |
