@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 274" role="img" aria-labelledby="title">
+<title id="title">Minimum Notice Rule architecture</title>
+<rect width="1080" height="274" rx="30" fill="#fafcff"/>
+<g font-family="Segoe UI,Arial,sans-serif" fill="#112b51">
+<text x="26" y="48" font-size="29" font-weight="700">How it works</text>
+<text x="1052" y="47" text-anchor="end" font-size="20">Python</text>
+<g transform="translate(20 77)" text-anchor="middle">
+  <rect width="227" height="169" rx="18" fill="#e9effa" stroke="#cfdbed"/>
+  <text x="113" y="38" font-size="17" fill="#486584">01</text>
+  <text x="113" y="78" font-weight="700" font-size="21">Local start</text>
+  <rect x="8" y="100" width="211" height="57" rx="12" fill="white"/>
+  <text x="113" y="136" font-size="19">Offset required</text>
+</g>
+<path d="M248 160h41m-10 -7 10 7 -10 7" stroke="#183b66" stroke-width="3" fill="none"/>
+<g transform="translate(291 77)" text-anchor="middle">
+  <rect width="227" height="169" rx="18" fill="#daf8ef" stroke="#cfdbed"/>
+  <text x="113" y="38" font-size="17" fill="#486584">02</text>
+  <text x="113" y="78" font-weight="700" font-size="21">Time zone</text>
+  <rect x="8" y="100" width="211" height="57" rx="12" fill="white"/>
+  <text x="113" y="136" font-size="19">Convert to UTC</text>
+</g>
+<path d="M519 160h41m-10 -7 10 7 -10 7" stroke="#183b66" stroke-width="3" fill="none"/>
+<g transform="translate(562 77)" text-anchor="middle">
+  <rect width="227" height="169" rx="18" fill="#e2efff" stroke="#cfdbed"/>
+  <text x="113" y="38" font-size="17" fill="#486584">03</text>
+  <text x="113" y="78" font-weight="700" font-size="21">Lead time</text>
+  <rect x="8" y="100" width="211" height="57" rx="12" fill="white"/>
+  <text x="113" y="136" font-size="19">Elapsed hours</text>
+</g>
+<path d="M790 160h41m-10 -7 10 7 -10 7" stroke="#183b66" stroke-width="3" fill="none"/>
+<g transform="translate(833 77)" text-anchor="middle">
+  <rect width="227" height="169" rx="18" fill="#eee7ff" stroke="#cfdbed"/>
+  <text x="113" y="38" font-size="17" fill="#486584">04</text>
+  <text x="113" y="78" font-weight="700" font-size="21">Decision</text>
+  <rect x="8" y="100" width="211" height="57" rx="12" fill="white"/>
+  <text x="113" y="136" font-size="19">Allow or reject</text>
+</g>
+</g></svg>

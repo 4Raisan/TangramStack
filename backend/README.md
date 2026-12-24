@@ -30,3 +30,4 @@
 | [Targeted Event Delivery](event-delivery/) | Luxora | Dispatch an update to one user, a role or all connected clients. |
 | [Live Session Revalidation](session-revalidation/) | Luxora | Refresh authorization for long-running connections when account state changes. |
 | [Schedule Overlap Check](schedule-overlap/) | Luxora | Compare a proposed booking interval with existing work before assigning a provider. |
+| [Minimum Notice Rule](minimum-notice/) | Luxora | Decide whether a proposed start leaves enough lead time. |
