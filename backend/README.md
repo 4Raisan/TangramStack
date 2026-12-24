@@ -20,3 +20,4 @@
 | [Verification Link Issuer](verification-link/) | Luxora | Generate a token, persist its hash and expiry, and pass the link to a mail adapter. |
 | [Rate Limit Keys](rate-limit-keys/) | Luxora | Turn multiple request identities into counter keys without storing raw identifiers in each key. |
 | [Signed Payment Callback](signed-callback/) | Luxora | Validate a PayHere callback before looking up or changing the order. |
+| [Duplicate Settlement Guard](settlement-guard/) | Luxora | Recognize repeated charge and refund notifications so the same state change is not applied twice. |
