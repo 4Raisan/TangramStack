@@ -23,3 +23,4 @@
 | [Duplicate Settlement Guard](settlement-guard/) | Luxora | Recognize repeated charge and refund notifications so the same state change is not applied twice. |
 | [Order Total Matcher](order-total/) | Luxora | Compare the reported amount and currency with the stored order before fulfillment. |
 | [Webhook Log Redactor](webhook-redaction/) | Luxora | Walk nested callback data and mask sensitive fields before recording an event. |
+| [Object Storage Adapter](object-storage/) | Luxora | Expose put, get and delete operations behind one object-key interface. |
