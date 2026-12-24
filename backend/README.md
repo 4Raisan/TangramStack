@@ -34,3 +34,4 @@
 | [Subscription Allowance](allowance-snapshot/) | Luxora | Resolve the limits and usage attached to an active subscription before granting a benefit. |
 | [Throttled Expiry Sweep](expiry-sweep/) | Luxora | Limit how often a request or timer can trigger stale booking processing. |
 | [Currency Quote Cache](quote-cache/) | Luxora | Reuse a recent exchange rate for conversions. |
+| [Transactional Cleanup Queue](transactional-cleanup/) | RaisanWall | Queue detached media keys in the same D1 batch only if the corresponding update won. |
