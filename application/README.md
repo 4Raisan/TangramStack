@@ -40,6 +40,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [API Base Resolver](api-base/) | Luxora | Resolve the backend address once for all frontend callers. |
 | [Request Timeout Guard](request-timeout/) | Luxora | Abort a slow fetch and clear its timer. |
 | [Revoked Session Cleanup](session-cleanup/) | Luxora | Clear stale browser session data for authentication failures while preserving ordinary permission errors. |
+| [Event Stream Subscription](event-stream/) | Luxora | Open an EventSource, route named events to handlers and close the stream on cleanup. |
 
 ## Not extracted yet
 
