@@ -37,6 +37,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Parent Monitor Centering](dialog-centering/) | NetCroc | Center a dialog on the monitor containing its parent and reduce its minimum size if space is limited. |
 | [Task Announcement Queue](task-announcements/) | J.E.A.N. | Queue short task announcements, suppress repeats and discard stale messages. |
 | [Per-App Usage Grouping](usage-grouping/) | NetCroc | Combine traffic sources under an application identity, filter tiny totals and sort by combined usage. |
+| [API Base Resolver](api-base/) | Luxora | Resolve the backend address once for all frontend callers. |
 
 ## Not extracted yet
 
