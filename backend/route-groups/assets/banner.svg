@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 208" role="img" aria-labelledby="title">
+  <title id="title">Route Group Switch</title>
+  <defs>
+    <style>
+      .title {fill:#17212d} .ink {color:#2851a3} .base {fill:#fbfcff;fill-opacity:.58}
+      @media (prefers-color-scheme:dark) {
+        .title {fill:#f5f7fb} .ink {color:#a2d7ff} .base {fill:#171c25;fill-opacity:.62}
+      }
+      @keyframes wipe {0% {transform:translateX(-420px)} 45%,100% {transform:translateX(1340px)}}
+      .wipe {animation:wipe 9s ease-in-out infinite;transform:translateX(-420px)}
+      @media (prefers-reduced-motion:reduce) {.wipe {animation:none}}
+    </style>
+    <clipPath id="panel"><rect x="2" y="2" width="1076" height="204" rx="40"/></clipPath>
+    <radialGradient id="a"><stop stop-color="#3794ef" stop-opacity=".38"/><stop offset="1" stop-color="#3794ef" stop-opacity="0"/></radialGradient>
+    <radialGradient id="b"><stop stop-color="#7167e8" stop-opacity=".32"/><stop offset="1" stop-color="#7167e8" stop-opacity="0"/></radialGradient>
+    <linearGradient id="edge" x2="1" y2="1">
+      <stop stop-color="#3794ef" stop-opacity=".65"/><stop offset=".42" stop-color="#8e9baa" stop-opacity=".22"/>
+      <stop offset=".76" stop-color="#7167e8" stop-opacity=".55"/><stop offset="1" stop-color="#fff" stop-opacity=".65"/>
+    </linearGradient>
+    <linearGradient id="glint"><stop stop-color="white" stop-opacity="0"/><stop offset=".55" stop-color="white" stop-opacity=".16"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
+  </defs>
+  <g clip-path="url(#panel)">
+    <path class="base" d="M0 0H1080V208H0Z"/>
+    <ellipse fill="url(#a)" cx="65" cy="-105" rx="505" ry="258"/>
+    <ellipse fill="url(#b)" cx="835" cy="245" rx="430" ry="245"/>
+    <ellipse fill="url(#a)" cx="1000" cy="10" rx="245" ry="223"/>
+    <g fill="none" stroke="url(#edge)" stroke-width="1.6">
+      <circle cx="938" cy="104" r="109"/><circle cx="938" cy="104" r="142" opacity=".56"/>
+      <circle cx="938" cy="104" r="179" opacity=".35"/>
+    </g>
+    <circle cx="938" cy="104" r="81" fill="white" fill-opacity=".1" stroke="#fff" stroke-opacity=".48" stroke-width="2"/>
+    <g class="wipe"><rect width="290" height="208" transform="skewX(-27)" fill="url(#glint)"/></g>
+  </g>
+  <rect x="2" y="2" width="1076" height="204" rx="40" fill="none" stroke="url(#edge)" stroke-width="2"/>
+  <g font-family="Segoe UI,Arial,sans-serif">
+    <text x="52" y="72" font-size="18" font-weight="600" letter-spacing="3" class="ink" fill="currentColor">TANGRAMSTACK  /  BACKEND</text>
+    <text x="49" y="145" font-size="57" font-weight="700" letter-spacing="-1.6" class="title">Route Group Switch</text>
+  </g>
+  <g class="ink" transform="translate(938 104) scale(.87)" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" fill="none" stroke-width="6">
+    <path d="M-45 -36H-15V-6H-45ZM15 6H45V36H15ZM-15 -21H31V6M-30 -6V21H-9"/>
+  </g>
+</svg>
