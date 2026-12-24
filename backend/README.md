@@ -15,3 +15,4 @@
 | [Message Size Guard](frame-limit/) | J.E.A.N. | Cap each newline-delimited message independently, even when a read contains several frames. |
 | [Authenticated Create Endpoint](create-endpoint/) | RaisanWall | Verify the session, parse and validate the submitted JSON, call the storage function and return the created object with 201. |
 | [Task Edit Policy](task-edit-policy/) | YakKeeper | Require restoration before editing an archived task and restrict text edits to its author or project owner. |
+| [Role Gate](role-gate/) | Luxora | Wrap a route with a list of allowed roles after session verification. |
