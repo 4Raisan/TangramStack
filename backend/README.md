@@ -35,3 +35,4 @@
 | [Throttled Expiry Sweep](expiry-sweep/) | Luxora | Limit how often a request or timer can trigger stale booking processing. |
 | [Currency Quote Cache](quote-cache/) | Luxora | Reuse a recent exchange rate for conversions. |
 | [Transactional Cleanup Queue](transactional-cleanup/) | RaisanWall | Queue detached media keys in the same D1 batch only if the corresponding update won. |
+| [Shared Media Deletion Guard](media-claim/) | RaisanWall | Read live references with a revision number and claim an unreferenced file only while that revision is current. |
