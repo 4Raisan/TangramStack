@@ -38,3 +38,4 @@
 | [Shared Media Deletion Guard](media-claim/) | RaisanWall | Read live references with a revision number and claim an unreferenced file only while that revision is current. |
 | [Retryable Object Cleanup](object-cleanup/) | RaisanWall | Leave failed deletions claimed and retry on the next run without reopening the attachment race. |
 | [Same-Origin Write Check](same-origin/) | RaisanWall | Compare the Origin header with the request URL before accepting a browser write. |
+| [Signed Browser Session](signed-session/) | RaisanWall | Sign and verify an expiring session with Web Crypto and issue it through a cookie. |
