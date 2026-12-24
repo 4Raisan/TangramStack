@@ -48,6 +48,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Display Picker](display-picker/) | Hannah | Attach monitor names, primary status and pixel dimensions as explicit alternatives to window handles. |
 | [Frame Read Timeout](frame-timeout/) | Hannah | Open a free-threaded capture pool, wait for a usable frame and abandon a stalled read. |
 | [Client Area Crop](client-crop/) | Hannah | Map the client rectangle into a full-window capture to remove borders and title bars. |
+| [Thumbnail Refresh](thumbnail-refresh/) | Hannah | Refresh source thumbnails in the background and discard results from an older selection generation. |
 
 ## Not extracted yet
 
