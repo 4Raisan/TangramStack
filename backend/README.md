@@ -32,3 +32,4 @@
 | [Schedule Overlap Check](schedule-overlap/) | Luxora | Compare a proposed booking interval with existing work before assigning a provider. |
 | [Minimum Notice Rule](minimum-notice/) | Luxora | Decide whether a proposed start leaves enough lead time. |
 | [Subscription Allowance](allowance-snapshot/) | Luxora | Resolve the limits and usage attached to an active subscription before granting a benefit. |
+| [Throttled Expiry Sweep](expiry-sweep/) | Luxora | Limit how often a request or timer can trigger stale booking processing. |
