@@ -42,3 +42,4 @@
 | [Login Attempt Reservation](login-reservation/) | RaisanWall | Reserve a login attempt in D1 before authentication and clear the counter after success. |
 | [Deduplicated Visit Signal](visit-signal/) | RaisanWall | Derive a path-specific client key before recording a visit to a valid page. |
 | [Streaming Body Limit](body-limit/) | RaisanWall | Stop reading a request once its byte budget is exceeded, even when the declared size is missing. |
+| [Dated Sitemap Generator](sitemap/) | RaisanWall | Escape URLs and include optional modification dates for public pages. |
