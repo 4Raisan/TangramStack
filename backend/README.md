@@ -39,3 +39,4 @@
 | [Retryable Object Cleanup](object-cleanup/) | RaisanWall | Leave failed deletions claimed and retry on the next run without reopening the attachment race. |
 | [Same-Origin Write Check](same-origin/) | RaisanWall | Compare the Origin header with the request URL before accepting a browser write. |
 | [Signed Browser Session](signed-session/) | RaisanWall | Sign and verify an expiring session with Web Crypto and issue it through a cookie. |
+| [Login Attempt Reservation](login-reservation/) | RaisanWall | Reserve a login attempt in D1 before authentication and clear the counter after success. |
