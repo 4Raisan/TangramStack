@@ -13,3 +13,4 @@
 | [Configuration Rollback](rollback-watchdog/) | NetCroc | Restore a pending configuration after timeout only if its transaction still owns the change. |
 | [Multi-File Publish Recovery](publish-recovery/) | 4Raisan | Restore a journaled snapshot after an interrupted update before trying the next group of generated files. |
 | [Log Retention Planner](log-retention/) | J.E.A.N. | Select old logs by age and count before deleting anything. |
+| [Direct Migration Connection](direct-connection/) | Luxora | Use an explicit direct URL or derive one from the Neon pooler hostname for migration locks. |
