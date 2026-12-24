@@ -37,3 +37,4 @@
 | [Transactional Cleanup Queue](transactional-cleanup/) | RaisanWall | Queue detached media keys in the same D1 batch only if the corresponding update won. |
 | [Shared Media Deletion Guard](media-claim/) | RaisanWall | Read live references with a revision number and claim an unreferenced file only while that revision is current. |
 | [Retryable Object Cleanup](object-cleanup/) | RaisanWall | Leave failed deletions claimed and retry on the next run without reopening the attachment race. |
+| [Same-Origin Write Check](same-origin/) | RaisanWall | Compare the Origin header with the request URL before accepting a browser write. |
