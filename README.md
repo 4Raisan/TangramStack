@@ -35,7 +35,7 @@ Review repositories, design README banners and prepare releases with this Codex 
 
 **[Automation](automation/)** · [Migrate Before Startup](automation/migrate-before-start/) · [Pending Migration Runner](automation/prisma-deploy/) · [Cloudflare Worker Deployment](automation/ci-cd/) · [Python Environment Preflight](automation/python-preflight/) · [Worker Watchdog](automation/worker-watchdog/) · [Bounded Output Collector](automation/output-collector/) · [Configuration Rollback](automation/rollback-watchdog/) · [Multi-File Publish Recovery](automation/publish-recovery/) · [Log Retention Planner](automation/log-retention/) · [Direct Migration Connection](automation/direct-connection/) · [Legacy Schema Repair](automation/schema-repair/)
 
-**[Containers](containers/)** · [One-Shot Migration Job](containers/migration-job/)
+**[Containers](containers/)** · [One-Shot Migration Job](containers/migration-job/) · [Frontend Build Stage](containers/docker/)
 
 ### Planned components
 
@@ -43,7 +43,7 @@ Review repositories, design README banners and prepare releases with this Codex 
 | --- | --- |
 | [Application](application/) | [Download manager](application/download-manager/) |
 | [Infrastructure](infrastructure/) | [Terraform](infrastructure/terraform/) · [Networking](infrastructure/networking/) |
-| [Containers](containers/) | [Docker](containers/docker/) · [Compose](containers/compose/) |
+| [Containers](containers/) | [Compose](containers/compose/) |
 
 Each component’s diagram belongs beside its implementation. [Architecture](architecture/) is reserved for notes and diagrams that span multiple components.
 
