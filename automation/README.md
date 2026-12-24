@@ -16,3 +16,4 @@
 | [Direct Migration Connection](direct-connection/) | Luxora | Use an explicit direct URL or derive one from the Neon pooler hostname for migration locks. |
 | [Legacy Schema Repair](schema-repair/) | Luxora | Add a missing version column only if absent after checking the baseline. |
 | [Changed-File Test Planner](test-planner/) | Luxora | Classify changed paths into CI suites and expand coverage for structural changes. |
+| [Worker Binding Injector](worker-bindings/) | RaisanWall | Validate the Wrangler config and insert D1 and KV identifiers from Actions secrets before a production build. |
