@@ -22,3 +22,4 @@
 | [Signed Payment Callback](signed-callback/) | Luxora | Validate a PayHere callback before looking up or changing the order. |
 | [Duplicate Settlement Guard](settlement-guard/) | Luxora | Recognize repeated charge and refund notifications so the same state change is not applied twice. |
 | [Order Total Matcher](order-total/) | Luxora | Compare the reported amount and currency with the stored order before fulfillment. |
+| [Webhook Log Redactor](webhook-redaction/) | Luxora | Walk nested callback data and mask sensitive fields before recording an event. |
