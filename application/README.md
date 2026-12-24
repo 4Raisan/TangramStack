@@ -43,6 +43,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Event Stream Subscription](event-stream/) | Luxora | Open an EventSource, route named events to handlers and close the stream on cleanup. |
 | [URL Slug Builder](url-slug/) | RaisanWall | Normalize a title into a path segment for public post links. |
 | [Validated JSON Request](json-request/) | RaisanWall | Return typed JSON or turn an API error into an editor-facing message. |
+| [Structured Data Encoder](structured-data/) | RaisanWall | Serialize page metadata into JSON-LD for embedding in a document. |
 
 ## Not extracted yet
 
