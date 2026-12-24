@@ -26,3 +26,4 @@
 | [Object Storage Adapter](object-storage/) | Luxora | Expose put, get and delete operations behind one object-key interface. |
 | [Account Number Mask](account-mask/) | Luxora | Show only a limited portion of an account identifier in responses and receipts. |
 | [Route Group Switch](route-groups/) | Luxora | Mount selected Express routers by service ownership so one app can serve a subset of endpoints. |
+| [Bounded Page Parser](pagination/) | Luxora | Convert incoming page parameters into a limited database query and return pagination metadata. |
