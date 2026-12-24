@@ -47,6 +47,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Visible Window Filter](visible-windows/) | Hannah | Match top-level handles to allowed processes and drop hidden, minimized, transparent and tool windows. |
 | [Display Picker](display-picker/) | Hannah | Attach monitor names, primary status and pixel dimensions as explicit alternatives to window handles. |
 | [Frame Read Timeout](frame-timeout/) | Hannah | Open a free-threaded capture pool, wait for a usable frame and abandon a stalled read. |
+| [Client Area Crop](client-crop/) | Hannah | Map the client rectangle into a full-window capture to remove borders and title bars. |
 
 ## Not extracted yet
 
