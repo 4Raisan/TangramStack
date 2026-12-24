@@ -27,3 +27,4 @@
 | [Account Number Mask](account-mask/) | Luxora | Show only a limited portion of an account identifier in responses and receipts. |
 | [Route Group Switch](route-groups/) | Luxora | Mount selected Express routers by service ownership so one app can serve a subset of endpoints. |
 | [Bounded Page Parser](pagination/) | Luxora | Convert incoming page parameters into a limited database query and return pagination metadata. |
+| [Targeted Event Delivery](event-delivery/) | Luxora | Dispatch an update to one user, a role or all connected clients. |
