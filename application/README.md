@@ -49,6 +49,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Frame Read Timeout](frame-timeout/) | Hannah | Open a free-threaded capture pool, wait for a usable frame and abandon a stalled read. |
 | [Client Area Crop](client-crop/) | Hannah | Map the client rectangle into a full-window capture to remove borders and title bars. |
 | [Thumbnail Refresh](thumbnail-refresh/) | Hannah | Refresh source thumbnails in the background and discard results from an older selection generation. |
+| [OCR Retry Crop](ocr-retry-crop/) | Hannah | Crop and enlarge the lower portion of a frame for a second read of small text. |
 
 ## Not extracted yet
 
