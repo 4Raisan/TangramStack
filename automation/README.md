@@ -18,3 +18,4 @@
 | [Changed-File Test Planner](test-planner/) | Luxora | Classify changed paths into CI suites and expand coverage for structural changes. |
 | [Worker Binding Injector](worker-bindings/) | RaisanWall | Validate the Wrangler config and insert D1 and KV identifiers from Actions secrets before a production build. |
 | [Branch Deployment Queue](branch-deployment-queue/) | RaisanWall | Group runs by Git ref and cancel superseded pull request checks while allowing a deployment to finish.. |
+| [Post-Deploy Route Checks](route-checks/) | RaisanWall | Request the homepage, feed, sitemap and robots file with retries and a timeout after deployment. |
