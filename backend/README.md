@@ -24,3 +24,4 @@
 | [Order Total Matcher](order-total/) | Luxora | Compare the reported amount and currency with the stored order before fulfillment. |
 | [Webhook Log Redactor](webhook-redaction/) | Luxora | Walk nested callback data and mask sensitive fields before recording an event. |
 | [Object Storage Adapter](object-storage/) | Luxora | Expose put, get and delete operations behind one object-key interface. |
+| [Account Number Mask](account-mask/) | Luxora | Show only a limited portion of an account identifier in responses and receipts. |
