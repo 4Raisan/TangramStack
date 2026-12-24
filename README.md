@@ -35,6 +35,8 @@ Review repositories, design README banners and prepare releases with this Codex 
 
 **[Automation](automation/)** · [Migrate Before Startup](automation/migrate-before-start/) · [Pending Migration Runner](automation/prisma-deploy/) · [Cloudflare Worker Deployment](automation/ci-cd/) · [Python Environment Preflight](automation/python-preflight/) · [Worker Watchdog](automation/worker-watchdog/) · [Bounded Output Collector](automation/output-collector/) · [Configuration Rollback](automation/rollback-watchdog/) · [Multi-File Publish Recovery](automation/publish-recovery/) · [Log Retention Planner](automation/log-retention/) · [Direct Migration Connection](automation/direct-connection/) · [Legacy Schema Repair](automation/schema-repair/)
 
+**[Containers](containers/)** · [One-Shot Migration Job](containers/migration-job/)
+
 ### Planned components
 
 | Area | Not extracted yet |

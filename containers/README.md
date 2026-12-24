@@ -1,8 +1,12 @@
 <h1><img src="../assets/containers.svg" width="100%" alt="Containers"></h1>
 
-Container pieces: image builds and Compose setups.
+## Complete
 
-Nothing is extracted yet. No Dockerfile or Compose file has been added as a stand-in.
+| Component | Original project | Purpose |
+| --- | --- | --- |
+| [One-Shot Migration Job](migration-job/) | Luxora | Run a separate Prisma deployment job for the split services instead of coupling every cold start to schema changes.. |
 
-- [docker](docker/) — not extracted yet
-- [compose](compose/) — not extracted yet
+## Not extracted yet
+
+- [Docker](docker/)
+- [Compose](compose/)

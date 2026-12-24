@@ -1,0 +1,10 @@
+services:
+  migrate:
+    image: ${APP_IMAGE:?Set APP_IMAGE}
+    profiles: [tools]
+    restart: "no"
+    environment:
+      DATABASE_URL: ${DIRECT_URL:?Set DIRECT_URL}
+      DIRECT_URL: ${DIRECT_URL:?Set DIRECT_URL}
+    entrypoint: ["node", "node_modules/prisma/build/index.js"]
+    command: ["migrate", "deploy", "--schema", "prisma/schema.prisma"]
