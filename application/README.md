@@ -46,6 +46,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Structured Data Encoder](structured-data/) | RaisanWall | Serialize page metadata into JSON-LD for embedding in a document. |
 | [Visible Window Filter](visible-windows/) | Hannah | Match top-level handles to allowed processes and drop hidden, minimized, transparent and tool windows. |
 | [Display Picker](display-picker/) | Hannah | Attach monitor names, primary status and pixel dimensions as explicit alternatives to window handles. |
+| [Frame Read Timeout](frame-timeout/) | Hannah | Open a free-threaded capture pool, wait for a usable frame and abandon a stalled read. |
 
 ## Not extracted yet
 
