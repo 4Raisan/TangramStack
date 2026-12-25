@@ -61,6 +61,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Content-Driven Window Height](content-height/) | YT-Duo | Adapt the native window to content while respecting a monitor-based height limit. |
 | [Monitor Work Area](monitor-work-area/) | YT-Duo | Get the usable physical bounds of the monitor containing a Tk window, excluding reserved desktop space. |
 | [Logical Monitor Height](logical-height/) | YT-Duo | Convert physical monitor height into Tk layout units using the current window scale. |
+| [Caption Hit Testing](caption-hit-test/) | YT-Duo | Identify the draggable title strip in a custom Windows frame while keeping controls interactive. |
 
 ## Not extracted yet
 
