@@ -57,6 +57,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Scroll Selection Into View](scroll-selection/) | Hannah | Adjust list offset just enough to keep the selected row visible. |
 | [Popup Wheel Forwarding](popup-wheel/) | Hannah | Route mouse wheel messages into the open owner-drawn list. |
 | [Status Pill](status-pill/) | Hannah | Draw a compact colored dot and label that update with application state. |
+| [Draggable Title Label](title-drag/) | YT-Duo | Begin a native drag on a primary press over the title without stealing button clicks. |
 
 ## Not extracted yet
 
