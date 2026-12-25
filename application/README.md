@@ -64,6 +64,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Caption Hit Testing](caption-hit-test/) | YT-Duo | Identify the draggable title strip in a custom Windows frame while keeping controls interactive. |
 | [Linked Time Fields](linked-times/) | YT-Duo | Move the end clock when the start catches it and flag invalid time ranges. |
 | [Merged Media Verifier](media-verifier/) | YT-Duo | Inspect the result with ffprobe and check its actual streams against the selection. |
+| [Download History Lookup](download-history/) | YT-Duo | Look up an item with its stream selection before repeating a completed transfer. |
 
 ## Not extracted yet
 
