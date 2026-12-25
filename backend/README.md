@@ -56,3 +56,4 @@
 | [Availability Window Check](availability-window/) | Sprinkle | Require the entire proposed booking to fit inside one availability window. |
 | [Atomic Result Recording](atomic-booking/) | Sprinkle | Insert the booking and store its retry key together so one cannot commit without the other. |
 | [Slot Conflict Translator](slot-conflict/) | Sprinkle | Convert a PostgreSQL exclusion violation wrapped by Prisma into a slot-taken result. |
+| [Basis Point Fee Calculator](basis-point-fee/) | Sprinkle | Calculate platform fees from integer cents and round once. |
