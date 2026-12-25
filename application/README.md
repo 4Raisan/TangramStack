@@ -54,6 +54,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Windows Title Bar Palette](window-palette/) | Hannah | Apply title bar appearance through Windows DWM alongside the app palette. |
 | [Copy Confirmation](copy-feedback/) | Hannah | Temporarily replace the copy glyph with a check mark after a successful copy. |
 | [Popup Shade](popup-shade/) | Hannah | Dim the parent window while a popup is active and restore it when the matching popup closes. |
+| [Scroll Selection Into View](scroll-selection/) | Hannah | Adjust list offset just enough to keep the selected row visible. |
 
 ## Not extracted yet
 
