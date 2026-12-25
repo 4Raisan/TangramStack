@@ -47,3 +47,4 @@
 | [Short Public ID Allocator](public-id/) | Quick-Drop-11 | Probe a bounded four-digit namespace and retry storage conflicts. |
 | [Storage Backend Selector](storage-selector/) | Quick-Drop-11 | Select a storage adapter by configuration and check its required operations at startup. |
 | [Expiring Record Reader](active-records/) | Quick-Drop-11 | Cap each record’s lifetime, remove expired entries and return the remainder newest first. |
+| [Orphan Cleanup Dispatcher](orphan-dispatch/) | Quick-Drop-11 | Choose provider-specific cleanup and avoid listing every blob once per room. |
