@@ -66,6 +66,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Merged Media Verifier](media-verifier/) | YT-Duo | Inspect the result with ffprobe and check its actual streams against the selection. |
 | [Download History Lookup](download-history/) | YT-Duo | Look up an item with its stream selection before repeating a completed transfer. |
 | [Orphan File Sweep](orphan-sweep/) | YT-Duo | Identify leftovers from interrupted work in managed download directories. |
+| [Quality Choice Builder](quality-choices/) | YT-Duo | Derive available video heights from format metadata for a quality selector. |
 
 ## Not extracted yet
 
