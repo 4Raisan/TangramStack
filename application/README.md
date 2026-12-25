@@ -83,6 +83,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Visible Page Render Queue](visible-page-render-queue/) | OmniView | Prioritize PDF pages near the viewport and drain pending work asynchronously. |
 | [ZIP Entry Expansion Limit](zip-entry-limit/) | OmniView | Reject a selected entry whose declared expanded size exceeds the document budget. |
 | [Recent Document Menu](recent-document-menu/) | OmniView | Maintain a stored list of recently opened files with a clear-history action. |
+| [Child Process Cancellation](process-cancellation/) | PyPack | Stop the active subprocess tree when a user cancels an installation. |
 
 ## Not extracted yet
 
