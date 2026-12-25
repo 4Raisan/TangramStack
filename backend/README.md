@@ -45,3 +45,4 @@
 | [Dated Sitemap Generator](sitemap/) | RaisanWall | Escape URLs and include optional modification dates for public pages. |
 | [Upload Retry Matcher](upload-retry/) | Quick-Drop-11 | Return the previous reservation for a matching request ID and reject different content under the same ID. |
 | [Short Public ID Allocator](public-id/) | Quick-Drop-11 | Probe a bounded four-digit namespace and retry storage conflicts. |
+| [Storage Backend Selector](storage-selector/) | Quick-Drop-11 | Select a storage adapter by configuration and check its required operations at startup. |
