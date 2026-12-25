@@ -50,3 +50,4 @@
 | [Orphan Cleanup Dispatcher](orphan-dispatch/) | Quick-Drop-11 | Choose provider-specific cleanup and avoid listing every blob once per room. |
 | [Public Storage Errors](storage-errors/) | Quick-Drop-11 | Convert a provider outage or suspension into a retry message without exposing raw service errors. |
 | [Non-Cacheable JSON Response](no-store-json/) | Quick-Drop-11 | Set content type, no-store and nosniff consistently when writing an API response. |
+| [Project Membership Check](project-access/) | YakKeeper | Admit owners or accepted members and check blocked status before returning board data. |
