@@ -89,6 +89,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Batch Version Lookup](batch-versions/) | PyPack | Inspect installed versions for multiple packages as a group to avoid repeated interpreter calls. |
 | [Windows DPI Initialization](dpi-initialization/) | PyPack | Request DPI awareness before building the Tk interface to improve scaling on high-density screens. |
 | [Tk Worker Event Pump](tk-event-pump/) | PyPack | Poll background results from the GUI loop so worker work stays separate from widget updates. |
+| [Virtual Environment Creator](virtual-environment/) | PyPack | Create an isolated Python environment and locate its interpreter for later package operations. |
 
 ## Not extracted yet
 
