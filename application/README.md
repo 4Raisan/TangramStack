@@ -59,6 +59,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Status Pill](status-pill/) | Hannah | Draw a compact colored dot and label that update with application state. |
 | [Draggable Title Label](title-drag/) | YT-Duo | Begin a native drag on a primary press over the title without stealing button clicks. |
 | [Content-Driven Window Height](content-height/) | YT-Duo | Adapt the native window to content while respecting a monitor-based height limit. |
+| [Monitor Work Area](monitor-work-area/) | YT-Duo | Get the usable physical bounds of the monitor containing a Tk window, excluding reserved desktop space. |
 
 ## Not extracted yet
 
