@@ -63,6 +63,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Logical Monitor Height](logical-height/) | YT-Duo | Convert physical monitor height into Tk layout units using the current window scale. |
 | [Caption Hit Testing](caption-hit-test/) | YT-Duo | Identify the draggable title strip in a custom Windows frame while keeping controls interactive. |
 | [Linked Time Fields](linked-times/) | YT-Duo | Move the end clock when the start catches it and flag invalid time ranges. |
+| [Merged Media Verifier](media-verifier/) | YT-Duo | Inspect the result with ffprobe and check its actual streams against the selection. |
 
 ## Not extracted yet
 
