@@ -88,6 +88,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Streaming Package Index](streaming-index/) | PyPack | Read package names incrementally from a Simple API HTML index without loading the entire page. |
 | [Batch Version Lookup](batch-versions/) | PyPack | Inspect installed versions for multiple packages as a group to avoid repeated interpreter calls. |
 | [Windows DPI Initialization](dpi-initialization/) | PyPack | Request DPI awareness before building the Tk interface to improve scaling on high-density screens. |
+| [Tk Worker Event Pump](tk-event-pump/) | PyPack | Poll background results from the GUI loop so worker work stays separate from widget updates. |
 
 ## Not extracted yet
 
