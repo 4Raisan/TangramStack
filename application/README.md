@@ -90,6 +90,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Windows DPI Initialization](dpi-initialization/) | PyPack | Request DPI awareness before building the Tk interface to improve scaling on high-density screens. |
 | [Tk Worker Event Pump](tk-event-pump/) | PyPack | Poll background results from the GUI loop so worker work stays separate from widget updates. |
 | [Virtual Environment Creator](virtual-environment/) | PyPack | Create an isolated Python environment and locate its interpreter for later package operations. |
+| [Atomic JSON Settings](atomic-settings/) | Cosplay | Write JSON through temporary storage before replacing the active configuration. |
 
 ## Not extracted yet
 
