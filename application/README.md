@@ -74,6 +74,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Desktop Preload Bridge](desktop-preload/) | OmniView | Expose named renderer operations through contextBridge and keep raw Electron IPC inside the preload script. |
 | [Desktop Support Links](desktop-support-links/) | OmniView | Open fixed project and discussion URLs through the Electron main process from a renderer action. |
 | [Recent File Persistence](recent-file-persistence/) | OmniView | Write history through a temporary file and rename it to protect the previous list. |
+| [File-Specific Draft Key](draft-filename/) | OmniView | Derive a stable draft filename from the normalized document path instead of embedding that path in the name. |
 
 ## Not extracted yet
 
