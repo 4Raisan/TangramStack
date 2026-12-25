@@ -76,6 +76,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Recent File Persistence](recent-file-persistence/) | OmniView | Write history through a temporary file and rename it to protect the previous list. |
 | [File-Specific Draft Key](draft-filename/) | OmniView | Derive a stable draft filename from the normalized document path instead of embedding that path in the name. |
 | [Draft Directory Pruning](draft-retention/) | OmniView | Reconcile saved drafts and interrupted writes on disk. |
+| [Text Encoding Probe](text-encoding-probe/) | OmniView | Recognize UTF-16 text before applying a binary-file heuristic. |
 
 ## Not extracted yet
 
