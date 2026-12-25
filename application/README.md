@@ -82,6 +82,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Current PDF Page Tracker](current-pdf-page/) | OmniView | Use binary search on page positions to update the current page while scrolling. |
 | [Visible Page Render Queue](visible-page-render-queue/) | OmniView | Prioritize PDF pages near the viewport and drain pending work asynchronously. |
 | [ZIP Entry Expansion Limit](zip-entry-limit/) | OmniView | Reject a selected entry whose declared expanded size exceeds the document budget. |
+| [Recent Document Menu](recent-document-menu/) | OmniView | Maintain a stored list of recently opened files with a clear-history action. |
 
 ## Not extracted yet
 
