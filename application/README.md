@@ -78,6 +78,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Draft Directory Pruning](draft-retention/) | OmniView | Reconcile saved drafts and interrupted writes on disk. |
 | [Text Encoding Probe](text-encoding-probe/) | OmniView | Recognize UTF-16 text before applying a binary-file heuristic. |
 | [Document Type Probe](document-type-probe/) | OmniView | Infer a viewer type from the file signature when the extension alone is unreliable. |
+| [Document HTML Sanitizer](document-html-sanitizer/) | OmniView | Apply a restricted DOMPurify policy to rendered markup and block active document elements. |
 
 ## Not extracted yet
 
