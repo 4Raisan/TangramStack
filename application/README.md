@@ -69,6 +69,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Quality Choice Builder](quality-choices/) | YT-Duo | Derive available video heights from format metadata for a quality selector. |
 | [Settings Location Migration](settings-migration/) | YT-Duo | Copy recognized legacy settings into a new location without overwriting current preferences. |
 | [Direct Upload Client](direct-upload/) | Quick-Drop-11 | Hash the file in the browser, reserve an upload through the API and confirm completion after transfer. |
+| [Banner Cropper](banner-crop/) | YakKeeper | Check image type and size, decode in the browser and scale to cover a 1200 × 400 canvas. |
 
 ## Not extracted yet
 
