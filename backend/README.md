@@ -52,3 +52,4 @@
 | [Non-Cacheable JSON Response](no-store-json/) | Quick-Drop-11 | Set content type, no-store and nosniff consistently when writing an API response. |
 | [Project Membership Check](project-access/) | YakKeeper | Admit owners or accepted members and check blocked status before returning board data. |
 | [Duplicate-Safe Task Joining](task-membership/) | YakKeeper | Prevent joining finished tasks and tolerate a concurrent duplicate membership insert. |
+| [Booking Retry Lookup](booking-retry/) | Sprinkle | Reuse a booking result only when customer, resource, key and normalized request data match. |
