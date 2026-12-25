@@ -67,6 +67,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Download History Lookup](download-history/) | YT-Duo | Look up an item with its stream selection before repeating a completed transfer. |
 | [Orphan File Sweep](orphan-sweep/) | YT-Duo | Identify leftovers from interrupted work in managed download directories. |
 | [Quality Choice Builder](quality-choices/) | YT-Duo | Derive available video heights from format metadata for a quality selector. |
+| [Settings Location Migration](settings-migration/) | YT-Duo | Copy recognized legacy settings into a new location without overwriting current preferences. |
 
 ## Not extracted yet
 
