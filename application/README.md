@@ -84,6 +84,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [ZIP Entry Expansion Limit](zip-entry-limit/) | OmniView | Reject a selected entry whose declared expanded size exceeds the document budget. |
 | [Recent Document Menu](recent-document-menu/) | OmniView | Maintain a stored list of recently opened files with a clear-history action. |
 | [Child Process Cancellation](process-cancellation/) | PyPack | Stop the active subprocess tree when a user cancels an installation. |
+| [Compact Package Index](package-index/) | PyPack | Store searchable package names in a flat structure with prefix buckets for candidate lookup. |
 
 ## Not extracted yet
 
