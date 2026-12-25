@@ -71,6 +71,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Direct Upload Client](direct-upload/) | Quick-Drop-11 | Hash the file in the browser, reserve an upload through the API and confirm completion after transfer. |
 | [Banner Cropper](banner-crop/) | YakKeeper | Check image type and size, decode in the browser and scale to cover a 1200 × 400 canvas. |
 | [Utility Class Merger](utility-classes/) | Sprinkle | Combine conditional CSS classes and resolve competing Tailwind utilities in a single helper. |
+| [Desktop Preload Bridge](desktop-preload/) | OmniView | Expose named renderer operations through contextBridge and keep raw Electron IPC inside the preload script. |
 
 ## Not extracted yet
 
