@@ -80,6 +80,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Document Type Probe](document-type-probe/) | OmniView | Infer a viewer type from the file signature when the extension alone is unreliable. |
 | [Document HTML Sanitizer](document-html-sanitizer/) | OmniView | Apply a restricted DOMPurify policy to rendered markup and block active document elements. |
 | [Current PDF Page Tracker](current-pdf-page/) | OmniView | Use binary search on page positions to update the current page while scrolling. |
+| [Visible Page Render Queue](visible-page-render-queue/) | OmniView | Prioritize PDF pages near the viewport and drain pending work asynchronously. |
 
 ## Not extracted yet
 
