@@ -65,6 +65,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Linked Time Fields](linked-times/) | YT-Duo | Move the end clock when the start catches it and flag invalid time ranges. |
 | [Merged Media Verifier](media-verifier/) | YT-Duo | Inspect the result with ffprobe and check its actual streams against the selection. |
 | [Download History Lookup](download-history/) | YT-Duo | Look up an item with its stream selection before repeating a completed transfer. |
+| [Orphan File Sweep](orphan-sweep/) | YT-Duo | Identify leftovers from interrupted work in managed download directories. |
 
 ## Not extracted yet
 
