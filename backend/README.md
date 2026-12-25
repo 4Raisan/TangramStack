@@ -53,3 +53,4 @@
 | [Project Membership Check](project-access/) | YakKeeper | Admit owners or accepted members and check blocked status before returning board data. |
 | [Duplicate-Safe Task Joining](task-membership/) | YakKeeper | Prevent joining finished tasks and tolerate a concurrent duplicate membership insert. |
 | [Booking Retry Lookup](booking-retry/) | Sprinkle | Reuse a booking result only when customer, resource, key and normalized request data match. |
+| [Availability Window Check](availability-window/) | Sprinkle | Require the entire proposed booking to fit inside one availability window. |
