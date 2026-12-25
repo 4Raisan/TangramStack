@@ -73,6 +73,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Utility Class Merger](utility-classes/) | Sprinkle | Combine conditional CSS classes and resolve competing Tailwind utilities in a single helper. |
 | [Desktop Preload Bridge](desktop-preload/) | OmniView | Expose named renderer operations through contextBridge and keep raw Electron IPC inside the preload script. |
 | [Desktop Support Links](desktop-support-links/) | OmniView | Open fixed project and discussion URLs through the Electron main process from a renderer action. |
+| [Recent File Persistence](recent-file-persistence/) | OmniView | Write history through a temporary file and rename it to protect the previous list. |
 
 ## Not extracted yet
 
