@@ -87,6 +87,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Compact Package Index](package-index/) | PyPack | Store searchable package names in a flat structure with prefix buckets for candidate lookup. |
 | [Streaming Package Index](streaming-index/) | PyPack | Read package names incrementally from a Simple API HTML index without loading the entire page. |
 | [Batch Version Lookup](batch-versions/) | PyPack | Inspect installed versions for multiple packages as a group to avoid repeated interpreter calls. |
+| [Windows DPI Initialization](dpi-initialization/) | PyPack | Request DPI awareness before building the Tk interface to improve scaling on high-density screens. |
 
 ## Not extracted yet
 
