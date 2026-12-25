@@ -68,6 +68,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Orphan File Sweep](orphan-sweep/) | YT-Duo | Identify leftovers from interrupted work in managed download directories. |
 | [Quality Choice Builder](quality-choices/) | YT-Duo | Derive available video heights from format metadata for a quality selector. |
 | [Settings Location Migration](settings-migration/) | YT-Duo | Copy recognized legacy settings into a new location without overwriting current preferences. |
+| [Direct Upload Client](direct-upload/) | Quick-Drop-11 | Hash the file in the browser, reserve an upload through the API and confirm completion after transfer. |
 
 ## Not extracted yet
 
