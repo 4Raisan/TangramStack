@@ -72,6 +72,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Banner Cropper](banner-crop/) | YakKeeper | Check image type and size, decode in the browser and scale to cover a 1200 × 400 canvas. |
 | [Utility Class Merger](utility-classes/) | Sprinkle | Combine conditional CSS classes and resolve competing Tailwind utilities in a single helper. |
 | [Desktop Preload Bridge](desktop-preload/) | OmniView | Expose named renderer operations through contextBridge and keep raw Electron IPC inside the preload script. |
+| [Desktop Support Links](desktop-support-links/) | OmniView | Open fixed project and discussion URLs through the Electron main process from a renderer action. |
 
 ## Not extracted yet
 
