@@ -43,3 +43,4 @@
 | [Deduplicated Visit Signal](visit-signal/) | RaisanWall | Derive a path-specific client key before recording a visit to a valid page. |
 | [Streaming Body Limit](body-limit/) | RaisanWall | Stop reading a request once its byte budget is exceeded, even when the declared size is missing. |
 | [Dated Sitemap Generator](sitemap/) | RaisanWall | Escape URLs and include optional modification dates for public pages. |
+| [Upload Retry Matcher](upload-retry/) | Quick-Drop-11 | Return the previous reservation for a matching request ID and reject different content under the same ID. |
