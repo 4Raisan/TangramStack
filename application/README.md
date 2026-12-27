@@ -118,6 +118,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Parser Worker Cancellation](parser-worker-cancellation/) | CodeWeb | Cancel an earlier parser worker when a new document is selected and handle fallback parsing. |
 | [Graph Lookup Indexes](graph-lookup-indexes/) | CodeWeb | Build reusable node and edge lookup tables for traversal and filtering. |
 | [Node Collision Resolver](node-collision-resolver/) | CodeWeb | Separate overlapping graph nodes using their displayed dimensions. |
+| [Graph Fingerprint](graph-fingerprint/) | CodeWeb | Derive a document identifier for associating saved view state with the correct graph. |
 
 ## Not extracted yet
 
