@@ -108,6 +108,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Local Media URL Adapter](local-media-url/) | LearningEdge | Convert a native file path into a webview media URL only when the Tauri runtime is present. |
 | [Scene Coverage Validator](scene-coverage/) | LearningEdge | Check scene IDs and source references for structural gaps before rendering generated material. |
 | [Bundled Tool Locator](bundled-tool/) | LearningEdge | Search expected sidecar locations for a packaged executable. |
+| [Source Path Exclusions](source-path-exclusions/) | CodeWeb | Remove ignored folders and files before parsing a project tree. |
 
 ## Not extracted yet
 
