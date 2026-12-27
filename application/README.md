@@ -103,6 +103,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Panel Docking](panel-docking/) | LearningEdge | Remove a pane and reinsert it beside a target using the selected edge. |
 | [Split-Pane Geometry](pane-geometry/) | LearningEdge | Convert nested split fractions into rectangles for visible panels. |
 | [Measured Text Wrapping](measured-wrap/) | LearningEdge | Break text using measured glyph widths and split a token when it cannot fit on one line. |
+| [Narration Partitioner](narration-parts/) | LearningEdge | Split narration across several visual parts to keep text aligned with paginated scenes. |
 
 ## Not extracted yet
 
