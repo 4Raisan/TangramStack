@@ -109,6 +109,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Scene Coverage Validator](scene-coverage/) | LearningEdge | Check scene IDs and source references for structural gaps before rendering generated material. |
 | [Bundled Tool Locator](bundled-tool/) | LearningEdge | Search expected sidecar locations for a packaged executable. |
 | [Source Path Exclusions](source-path-exclusions/) | CodeWeb | Remove ignored folders and files before parsing a project tree. |
+| [Source Offset Locator](source-offset-locator/) | CodeWeb | Index line starts once and use binary search to convert parser offsets into line numbers. |
 
 ## Not extracted yet
 
