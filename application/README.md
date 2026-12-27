@@ -122,6 +122,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Floating Panel Placement](floating-panel-placement/) | NetCroc | Anchor a compact panel to an edge or a saved position inside the chosen monitor. |
 | [Screen Edge Trigger](screen-edge-trigger/) | NetCroc | Detect a pointer entering a narrow edge zone while ignoring points outside the selected monitor. |
 | [Maximize and Restore Toggle](maximize-restore/) | NetCroc | Save the previous Tk geometry, fill the current monitor work area and switch the maximize glyph on restore. |
+| [Tk Title Bar Controls](tk-title-controls/) | NetCroc | Wire close, minimize and tray buttons to separate handlers and keep the surrounding header draggable. |
 
 ## Not extracted yet
 
