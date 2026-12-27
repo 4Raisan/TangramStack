@@ -95,6 +95,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Transport Heartbeat](transport-heartbeat/) | J.E.A.N. | Track the latest activity and report how long a connection has been silent. |
 | [Windows Argument Quoting](windows-arguments/) | J.E.A.N. | Preserve empty arguments, embedded quotes and trailing backslashes when building a native process command line. |
 | [Windows Environment Block](windows-environment/) | J.E.A.N. | Produce an ordered UTF-16 environment block with the terminator expected by Windows process creation. |
+| [Capture Retention Ledger](capture-retention/) | J.E.A.N. | Reconcile the manifest against owned captures before applying retention rules and preserve manually kept files. |
 
 ## Not extracted yet
 
