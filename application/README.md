@@ -93,6 +93,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Atomic JSON Settings](atomic-settings/) | Cosplay | Write JSON through temporary storage before replacing the active configuration. |
 | [Corrupt Settings Backup](corrupt-settings/) | Cosplay | Preserve an unreadable configuration separately so recovery can start without losing the original. |
 | [Transport Heartbeat](transport-heartbeat/) | J.E.A.N. | Track the latest activity and report how long a connection has been silent. |
+| [Windows Argument Quoting](windows-arguments/) | J.E.A.N. | Preserve empty arguments, embedded quotes and trailing backslashes when building a native process command line. |
 
 ## Not extracted yet
 
