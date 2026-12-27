@@ -127,6 +127,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Conditional Update Button](conditional-update-button/) | NetCroc | Show a sidebar update button only when the release check reports a newer version. |
 | [Tk GitHub Sidebar Button](github-sidebar-button/) | NetCroc | Open the configured repository in the default browser from a star button above the version label. |
 | [Plain-Language Error Summary](error-summary/) | NetCroc | Map technical failures to a short title and user-facing explanation while keeping details available. |
+| [Resolver Comparison](resolver-comparison/) | NetCroc | Shuffle repeated DNS measurements and rank by failure count before median latency. |
 
 ## Not extracted yet
 
