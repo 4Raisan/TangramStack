@@ -58,3 +58,4 @@
 | [Slot Conflict Translator](slot-conflict/) | Sprinkle | Convert a PostgreSQL exclusion violation wrapped by Prisma into a slot-taken result. |
 | [Basis Point Fee Calculator](basis-point-fee/) | Sprinkle | Calculate platform fees from integer cents and round once. |
 | [Per-Task Model Override](model-override/) | Cosplay | Resolve the effective model for a named task slot and fall back to shared defaults. |
+| [Provider Attempt List](provider-attempts/) | Cosplay | Build an ordered sequence of primary and fallback model targets from routing configuration. |
