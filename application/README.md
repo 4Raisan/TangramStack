@@ -120,6 +120,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Node Collision Resolver](node-collision-resolver/) | CodeWeb | Separate overlapping graph nodes using their displayed dimensions. |
 | [Graph Fingerprint](graph-fingerprint/) | CodeWeb | Derive a document identifier for associating saved view state with the correct graph. |
 | [Floating Panel Placement](floating-panel-placement/) | NetCroc | Anchor a compact panel to an edge or a saved position inside the chosen monitor. |
+| [Screen Edge Trigger](screen-edge-trigger/) | NetCroc | Detect a pointer entering a narrow edge zone while ignoring points outside the selected monitor. |
 
 ## Not extracted yet
 
