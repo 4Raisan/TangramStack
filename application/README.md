@@ -98,6 +98,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Capture Retention Ledger](capture-retention/) | J.E.A.N. | Reconcile the manifest against owned captures before applying retention rules and preserve manually kept files. |
 | [Recoverable Workspace Trash](workspace-trash/) | J.E.A.N. | Move a workspace item into managed storage with a restore path. |
 | [Spoken Task Controls](spoken-controls/) | J.E.A.N. | Accept a small set of exact spoken commands only while a task is active. |
+| [Decision Audit Record](decision-record/) | J.E.A.N. | Build a structured event from a policy decision with optional task, working directory and outcome fields. |
 
 ## Not extracted yet
 
