@@ -111,6 +111,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Source Path Exclusions](source-path-exclusions/) | CodeWeb | Remove ignored folders and files before parsing a project tree. |
 | [Source Offset Locator](source-offset-locator/) | CodeWeb | Index line starts once and use binary search to convert parser offsets into line numbers. |
 | [Relative Import Resolver](relative-import-resolver/) | CodeWeb | Try candidate extensions and local paths to connect an import to a tracked file. |
+| [Python Import Resolver](python-import-resolver/) | CodeWeb | Map Python package and module names to candidate source files. |
 
 ## Not extracted yet
 
