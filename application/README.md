@@ -106,6 +106,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Narration Partitioner](narration-parts/) | LearningEdge | Split narration across several visual parts to keep text aligned with paginated scenes. |
 | [Typed Tauri Command Bridge](tauri-command/) | LearningEdge | Lazy-load Tauri core and invoke a named Rust command with typed frontend results. |
 | [Local Media URL Adapter](local-media-url/) | LearningEdge | Convert a native file path into a webview media URL only when the Tauri runtime is present. |
+| [Scene Coverage Validator](scene-coverage/) | LearningEdge | Check scene IDs and source references for structural gaps before rendering generated material. |
 
 ## Not extracted yet
 
