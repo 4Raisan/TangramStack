@@ -64,3 +64,4 @@
 | [Recent Activity Buffer](activity-buffer/) | Cosplay | Keep a bounded stream of recent events and expose a snapshot for the UI. |
 | [Provider Error Formatter](provider-errors/) | Cosplay | Translate internal proxy failures to the error format expected by the requesting API client. |
 | [Conversation History Cache](conversation-cache/) | Cosplay | Retain cloned message sequences by response ID and evict the oldest entries at capacity. |
+| [Server-Sent Event Reader](event-reader/) | Cosplay | Iterate over streamed upstream events and forward complete payloads to a callback. |
