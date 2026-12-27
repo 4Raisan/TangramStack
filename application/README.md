@@ -115,6 +115,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [HTTP Route Extractor](http-route-extractor/) | CodeWeb | Identify server route declarations and retain their source location for inspection. |
 | [Frontend Call Finder](frontend-call-finder/) | CodeWeb | Extract frontend API call sites and the paths they request from source text. |
 | [Dropped Directory Reader](dropped-directory-reader/) | CodeWeb | Convert a browser file or directory drop into relative-path records for local processing. |
+| [Parser Worker Cancellation](parser-worker-cancellation/) | CodeWeb | Cancel an earlier parser worker when a new document is selected and handle fallback parsing. |
 
 ## Not extracted yet
 
