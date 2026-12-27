@@ -126,6 +126,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Close to Tray Preference](close-to-tray/) | NetCroc | Choose between hiding and quitting when the user closes the window. |
 | [Conditional Update Button](conditional-update-button/) | NetCroc | Show a sidebar update button only when the release check reports a newer version. |
 | [Tk GitHub Sidebar Button](github-sidebar-button/) | NetCroc | Open the configured repository in the default browser from a star button above the version label. |
+| [Plain-Language Error Summary](error-summary/) | NetCroc | Map technical failures to a short title and user-facing explanation while keeping details available. |
 
 ## Not extracted yet
 
