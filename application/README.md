@@ -104,6 +104,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Split-Pane Geometry](pane-geometry/) | LearningEdge | Convert nested split fractions into rectangles for visible panels. |
 | [Measured Text Wrapping](measured-wrap/) | LearningEdge | Break text using measured glyph widths and split a token when it cannot fit on one line. |
 | [Narration Partitioner](narration-parts/) | LearningEdge | Split narration across several visual parts to keep text aligned with paginated scenes. |
+| [Typed Tauri Command Bridge](tauri-command/) | LearningEdge | Lazy-load Tauri core and invoke a named Rust command with typed frontend results. |
 
 ## Not extracted yet
 
