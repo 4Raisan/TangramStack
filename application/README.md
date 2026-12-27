@@ -99,6 +99,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Recoverable Workspace Trash](workspace-trash/) | J.E.A.N. | Move a workspace item into managed storage with a restore path. |
 | [Spoken Task Controls](spoken-controls/) | J.E.A.N. | Accept a small set of exact spoken commands only while a task is active. |
 | [Decision Audit Record](decision-record/) | J.E.A.N. | Build a structured event from a policy decision with optional task, working directory and outcome fields. |
+| [Saved Layout Validator](saved-layout/) | LearningEdge | Restore a panel tree only when its structure and pane membership are valid. |
 
 ## Not extracted yet
 
