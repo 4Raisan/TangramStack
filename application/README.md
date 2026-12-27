@@ -107,6 +107,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Typed Tauri Command Bridge](tauri-command/) | LearningEdge | Lazy-load Tauri core and invoke a named Rust command with typed frontend results. |
 | [Local Media URL Adapter](local-media-url/) | LearningEdge | Convert a native file path into a webview media URL only when the Tauri runtime is present. |
 | [Scene Coverage Validator](scene-coverage/) | LearningEdge | Check scene IDs and source references for structural gaps before rendering generated material. |
+| [Bundled Tool Locator](bundled-tool/) | LearningEdge | Search expected sidecar locations for a packaged executable. |
 
 ## Not extracted yet
 
