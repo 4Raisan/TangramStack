@@ -116,6 +116,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Frontend Call Finder](frontend-call-finder/) | CodeWeb | Extract frontend API call sites and the paths they request from source text. |
 | [Dropped Directory Reader](dropped-directory-reader/) | CodeWeb | Convert a browser file or directory drop into relative-path records for local processing. |
 | [Parser Worker Cancellation](parser-worker-cancellation/) | CodeWeb | Cancel an earlier parser worker when a new document is selected and handle fallback parsing. |
+| [Graph Lookup Indexes](graph-lookup-indexes/) | CodeWeb | Build reusable node and edge lookup tables for traversal and filtering. |
 
 ## Not extracted yet
 
