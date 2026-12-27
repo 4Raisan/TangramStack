@@ -117,6 +117,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Dropped Directory Reader](dropped-directory-reader/) | CodeWeb | Convert a browser file or directory drop into relative-path records for local processing. |
 | [Parser Worker Cancellation](parser-worker-cancellation/) | CodeWeb | Cancel an earlier parser worker when a new document is selected and handle fallback parsing. |
 | [Graph Lookup Indexes](graph-lookup-indexes/) | CodeWeb | Build reusable node and edge lookup tables for traversal and filtering. |
+| [Node Collision Resolver](node-collision-resolver/) | CodeWeb | Separate overlapping graph nodes using their displayed dimensions. |
 
 ## Not extracted yet
 
