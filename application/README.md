@@ -113,6 +113,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Relative Import Resolver](relative-import-resolver/) | CodeWeb | Try candidate extensions and local paths to connect an import to a tracked file. |
 | [Python Import Resolver](python-import-resolver/) | CodeWeb | Map Python package and module names to candidate source files. |
 | [HTTP Route Extractor](http-route-extractor/) | CodeWeb | Identify server route declarations and retain their source location for inspection. |
+| [Frontend Call Finder](frontend-call-finder/) | CodeWeb | Extract frontend API call sites and the paths they request from source text. |
 
 ## Not extracted yet
 
