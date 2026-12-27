@@ -102,6 +102,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Saved Layout Validator](saved-layout/) | LearningEdge | Restore a panel tree only when its structure and pane membership are valid. |
 | [Panel Docking](panel-docking/) | LearningEdge | Remove a pane and reinsert it beside a target using the selected edge. |
 | [Split-Pane Geometry](pane-geometry/) | LearningEdge | Convert nested split fractions into rectangles for visible panels. |
+| [Measured Text Wrapping](measured-wrap/) | LearningEdge | Break text using measured glyph widths and split a token when it cannot fit on one line. |
 
 ## Not extracted yet
 
