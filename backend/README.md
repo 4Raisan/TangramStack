@@ -60,3 +60,4 @@
 | [Per-Task Model Override](model-override/) | Cosplay | Resolve the effective model for a named task slot and fall back to shared defaults. |
 | [Provider Attempt List](provider-attempts/) | Cosplay | Build an ordered sequence of primary and fallback model targets from routing configuration. |
 | [Provider Base URL](provider-base-url/) | Cosplay | Clean a configured endpoint before deriving model-list and chat URLs. |
+| [Model Discovery Adapter](model-discovery/) | Cosplay | Fetch available model IDs using the configured provider’s listing format. |
