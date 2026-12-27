@@ -125,6 +125,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Tk Title Bar Controls](tk-title-controls/) | NetCroc | Wire close, minimize and tray buttons to separate handlers and keep the surrounding header draggable. |
 | [Close to Tray Preference](close-to-tray/) | NetCroc | Choose between hiding and quitting when the user closes the window. |
 | [Conditional Update Button](conditional-update-button/) | NetCroc | Show a sidebar update button only when the release check reports a newer version. |
+| [Tk GitHub Sidebar Button](github-sidebar-button/) | NetCroc | Open the configured repository in the default browser from a star button above the version label. |
 
 ## Not extracted yet
 
