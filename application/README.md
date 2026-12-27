@@ -128,6 +128,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Tk GitHub Sidebar Button](github-sidebar-button/) | NetCroc | Open the configured repository in the default browser from a star button above the version label. |
 | [Plain-Language Error Summary](error-summary/) | NetCroc | Map technical failures to a short title and user-facing explanation while keeping details available. |
 | [Resolver Comparison](resolver-comparison/) | NetCroc | Shuffle repeated DNS measurements and rank by failure count before median latency. |
+| [Baseline Health Check](baseline-health-check/) | NetCroc | Check connectivity and snapshot the adapter before attempting a settings change. |
 
 ## Not extracted yet
 
