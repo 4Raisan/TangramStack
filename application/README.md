@@ -92,6 +92,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Virtual Environment Creator](virtual-environment/) | PyPack | Create an isolated Python environment and locate its interpreter for later package operations. |
 | [Atomic JSON Settings](atomic-settings/) | Cosplay | Write JSON through temporary storage before replacing the active configuration. |
 | [Corrupt Settings Backup](corrupt-settings/) | Cosplay | Preserve an unreadable configuration separately so recovery can start without losing the original. |
+| [Transport Heartbeat](transport-heartbeat/) | J.E.A.N. | Track the latest activity and report how long a connection has been silent. |
 
 ## Not extracted yet
 
