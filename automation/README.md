@@ -21,3 +21,4 @@
 | [Post-Deploy Route Checks](route-checks/) | RaisanWall | Request the homepage, feed, sitemap and robots file with retries and a timeout after deployment. |
 | [Scheduled Worker Handler](scheduled-worker/) | RaisanWall | Route a Cloudflare scheduled event to a maintenance function while leaving web requests with Astro. |
 | [Theme Preview Renderer](theme-preview/) | 4Raisan | Render SVG assets in controlled light and dark browser viewports for repeatable screenshots. |
+| [Change-Only Asset Commit](asset-commit/) | 4Raisan | Stage only generated outputs and skip the bot commit and push when the staged diff is empty. |
