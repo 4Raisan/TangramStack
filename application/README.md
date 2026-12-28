@@ -162,6 +162,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Fixed-Width Input Display](fixed-width-input-display/) | tkinter_Calculator_project01.py | Keep the full input buffer while displaying only the last 20 characters. |
 | [Data-Driven Keypad](data-driven-keypad/) | tkinter_Calculator_project01.py | Build button labels and grid coordinates from a small table so layouts can change independently of actions. |
 | [Paired Input Processing](paired-input-processing/) | py-Tricks | Parse two integer lists and apply a function pairwise. |
+| [Elapsed-Time Display](elapsed-time-display/) | py-Libraries | Measure an operation using a performance counter and format the result to two decimal places. |
 
 ## Not extracted yet
 
