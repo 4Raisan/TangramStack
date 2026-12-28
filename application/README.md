@@ -132,6 +132,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Data Precision Notice](precision-notice/) | NetCroc | Tell the reader when a chart includes coarse legacy records or minute buckets. |
 | [Usage CSV Export](usage-csv/) | NetCroc | Write queried usage records to a CSV file for a chosen time range and grouping. |
 | [Calendar Label Spacing](calendar-labels/) | 4Raisan | Keep the newest month visible and leave enough horizontal space between earlier labels. |
+| [Daily Series Validator](daily-series/) | 4Raisan | Reject gaps, duplicate dates, weekday mismatches and negative counts in a contribution calendar. |
 
 ## Not extracted yet
 
