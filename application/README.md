@@ -141,6 +141,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Repeatable Landscape Variation](landscape-variation/) | Portfolio | Seed a small visual randomizer so a procedurally drawn scene stays consistent across redraws. |
 | [Label Conflict Cleaner](label-conflict-cleaner/) | DisasterWatch | Remove blank examples, conflicting labels and duplicate texts and record how many rows each rule removed. |
 | [Repeatable Stratified Split](stratified-split/) | DisasterWatch | Use a fixed seed and label proportions to create comparable train, validation and test sets. |
+| [Validation Blend Selector](validation-blend-selector/) | DisasterWatch | Score candidate weights on validation predictions and retain the score table with the chosen weight. |
 
 ## Not extracted yet
 
