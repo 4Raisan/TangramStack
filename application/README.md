@@ -131,6 +131,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Baseline Health Check](baseline-health-check/) | NetCroc | Check connectivity and snapshot the adapter before attempting a settings change. |
 | [Data Precision Notice](precision-notice/) | NetCroc | Tell the reader when a chart includes coarse legacy records or minute buckets. |
 | [Usage CSV Export](usage-csv/) | NetCroc | Write queried usage records to a CSV file for a chosen time range and grouping. |
+| [Calendar Label Spacing](calendar-labels/) | 4Raisan | Keep the newest month visible and leave enough horizontal space between earlier labels. |
 
 ## Not extracted yet
 
