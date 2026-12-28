@@ -156,6 +156,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Path Field Placeholder](path-field-placeholder/) | Git-Mate | Restore a hint on blur. |
 | [Minimum-Value Stepper](minimum-value-stepper/) | Git-Mate | Change a read-only display with plus and minus controls and stop decrementing at one. |
 | [Conditional History Button](conditional-history-button/) | Git-Mate | Enable the history action when its prerequisite holds. |
+| [Bounded Image Navigation](bounded-image-navigation/) | Tkinter-GUI-making- | Move the current image index without crossing the first or last entry. |
 
 ## Not extracted yet
 
