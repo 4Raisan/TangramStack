@@ -144,6 +144,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Validation Blend Selector](validation-blend-selector/) | DisasterWatch | Score candidate weights on validation predictions and retain the score table with the chosen weight. |
 | [Single-Item Inference Timer](single-item-inference-timer/) | DisasterWatch | Time repeated individual predictions and report their median separately from training time. |
 | [Accuracy Uncertainty Interval](wilson-interval/) | DisasterWatch | Return a Wilson interval for a binomial proportion so small evaluation sets show uncertainty. |
+| [Experiment Seed Setup](experiment-seed/) | DisasterWatch | Apply a run seed to Python, NumPy and available PyTorch generators. |
 
 ## Not extracted yet
 
