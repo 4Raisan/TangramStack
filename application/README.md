@@ -151,6 +151,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Chart Range Padding](chart-range-padding/) | Decision-Model-Benchmarks | Give axes a minimum margin even when measured values have little spread. |
 | [Graph Node Removal](graph-node-removal/) | Smart-City-Algorithms | Remove a location and clean up incoming adjacency references in the same operation. |
 | [Breadth-First Traversal](breadth-first-traversal/) | Smart-City-Algorithms | Visit reachable neighbors once using a queue and visited set. |
+| [Ordered Tree Deletion](ordered-tree-deletion/) | Smart-City-Algorithms | Preserve search-tree ordering when deleting a node with zero, one or two children. |
 
 ## Not extracted yet
 
