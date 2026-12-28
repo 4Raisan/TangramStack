@@ -158,6 +158,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Conditional History Button](conditional-history-button/) | Git-Mate | Enable the history action when its prerequisite holds. |
 | [Bounded Image Navigation](bounded-image-navigation/) | Tkinter-GUI-making- | Move the current image index without crossing the first or last entry. |
 | [Tk Window Icon](tk-window-icon/) | Tkinter-GUI-making- | Set a window icon from an ICO asset. |
+| [Message Severity Dialogs](message-severity-dialogs/) | Tkinter-GUI-making- | Choose native information, warning or error dialogs according to the action result. |
 
 ## Not extracted yet
 
