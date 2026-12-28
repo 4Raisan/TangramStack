@@ -139,6 +139,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Visibility-Aware Animation Loop](visible-animation/) | Portfolio | Start a frame only for a visible scene in an active tab and resume on visibility changes. |
 | [High-DPI Canvas Budget](canvas-density/) | Portfolio | Scale the backing canvas to device density with a cap of 2× to limit pixel work. |
 | [Repeatable Landscape Variation](landscape-variation/) | Portfolio | Seed a small visual randomizer so a procedurally drawn scene stays consistent across redraws. |
+| [Label Conflict Cleaner](label-conflict-cleaner/) | DisasterWatch | Remove blank examples, conflicting labels and duplicate texts and record how many rows each rule removed. |
 
 ## Not extracted yet
 
