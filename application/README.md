@@ -142,6 +142,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Label Conflict Cleaner](label-conflict-cleaner/) | DisasterWatch | Remove blank examples, conflicting labels and duplicate texts and record how many rows each rule removed. |
 | [Repeatable Stratified Split](stratified-split/) | DisasterWatch | Use a fixed seed and label proportions to create comparable train, validation and test sets. |
 | [Validation Blend Selector](validation-blend-selector/) | DisasterWatch | Score candidate weights on validation predictions and retain the score table with the chosen weight. |
+| [Single-Item Inference Timer](single-item-inference-timer/) | DisasterWatch | Time repeated individual predictions and report their median separately from training time. |
 
 ## Not extracted yet
 
