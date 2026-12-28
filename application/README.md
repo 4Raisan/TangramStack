@@ -157,6 +157,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Minimum-Value Stepper](minimum-value-stepper/) | Git-Mate | Change a read-only display with plus and minus controls and stop decrementing at one. |
 | [Conditional History Button](conditional-history-button/) | Git-Mate | Enable the history action when its prerequisite holds. |
 | [Bounded Image Navigation](bounded-image-navigation/) | Tkinter-GUI-making- | Move the current image index without crossing the first or last entry. |
+| [Tk Window Icon](tk-window-icon/) | Tkinter-GUI-making- | Set a window icon from an ICO asset. |
 
 ## Not extracted yet
 
