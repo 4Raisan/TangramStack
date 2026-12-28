@@ -133,6 +133,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Usage CSV Export](usage-csv/) | NetCroc | Write queried usage records to a CSV file for a chosen time range and grouping. |
 | [Calendar Label Spacing](calendar-labels/) | 4Raisan | Keep the newest month visible and leave enough horizontal space between earlier labels. |
 | [Daily Series Validator](daily-series/) | 4Raisan | Reject gaps, duplicate dates, weekday mismatches and negative counts in a contribution calendar. |
+| [Durable Single-File Write](durable-write/) | 4Raisan | Flush and sync a temporary file in the target folder before replacing the destination. |
 
 ## Not extracted yet
 
