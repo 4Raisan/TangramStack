@@ -146,6 +146,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Accuracy Uncertainty Interval](wilson-interval/) | DisasterWatch | Return a Wilson interval for a binomial proportion so small evaluation sets show uncertainty. |
 | [Experiment Seed Setup](experiment-seed/) | DisasterWatch | Apply a run seed to Python, NumPy and available PyTorch generators. |
 | [Renamed Filter Migration](filter-name-migration/) | Decision-Model-Benchmarks | Translate old model labels when loading saved chart settings so prior selections remain usable. |
+| [Ordered Comparison Filter](ordered-comparison-filter/) | Decision-Model-Benchmarks | Resolve selected rows in a stable user-defined order across multiple result sets. |
 
 ## Not extracted yet
 
