@@ -147,6 +147,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Experiment Seed Setup](experiment-seed/) | DisasterWatch | Apply a run seed to Python, NumPy and available PyTorch generators. |
 | [Renamed Filter Migration](filter-name-migration/) | Decision-Model-Benchmarks | Translate old model labels when loading saved chart settings so prior selections remain usable. |
 | [Ordered Comparison Filter](ordered-comparison-filter/) | Decision-Model-Benchmarks | Resolve selected rows in a stable user-defined order across multiple result sets. |
+| [Missing Chart Metrics](chart-missing-metrics/) | Decision-Model-Benchmarks | Skip observations without both requested values and show an explicit empty chart state. |
 
 ## Not extracted yet
 
