@@ -1,0 +1,4 @@
+interface:
+  display_name: "CodeWeb"
+  short_description: "Explore code maps and exchange Graphify graphs"
+  default_prompt: "Use $codeweb to map this project and inspect the evidence for a dependency."

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Graphify Repo"
+  short_description: "Trace repository dependencies back to source"
+  default_prompt: "Use $graphify-repo to trace a dependency and verify each hop against the source."

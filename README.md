@@ -21,6 +21,10 @@ Review repositories, design README banners and prepare releases with this Codex 
 
 <!-- /repo-manager:download -->
 
+### [Repository graphs](skills/README.md#repository-graphs)
+
+Use **[Graphify Repo](skills/graphify-repo/)** to trace a dependency and check the source lines. Use **[CodeWeb](skills/codeweb/)** to explore a project in the browser or [convert a graph in either direction](skills/codeweb/README.md#exchange-graphs).
+
 ### [Application](application/)
 
 **[GitHub Release Updater](application/github-updater/)** checks for a matching app build at launch and verifies the download before handing it to your app.
