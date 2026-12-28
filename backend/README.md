@@ -67,3 +67,4 @@
 | [Server-Sent Event Reader](event-reader/) | Cosplay | Iterate over streamed upstream events and forward complete payloads to a callback. |
 | [JSON to Stream Adapter](json-to-stream/) | Cosplay | Wrap a completed chat response in streaming event format for callers that expect SSE. |
 | [History Retention Sweep](history-retention/) | NetCroc | Prune minute, daily and legacy usage tables with cutoffs appropriate to each time resolution. |
+| [Public and Private Cache Policy](response-cache-policy/) | RaisanWall | Allow brief public caching for listings while forcing private editor responses to use no-store. |
