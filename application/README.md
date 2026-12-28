@@ -149,6 +149,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Ordered Comparison Filter](ordered-comparison-filter/) | Decision-Model-Benchmarks | Resolve selected rows in a stable user-defined order across multiple result sets. |
 | [Missing Chart Metrics](chart-missing-metrics/) | Decision-Model-Benchmarks | Skip observations without both requested values and show an explicit empty chart state. |
 | [Chart Range Padding](chart-range-padding/) | Decision-Model-Benchmarks | Give axes a minimum margin even when measured values have little spread. |
+| [Graph Node Removal](graph-node-removal/) | Smart-City-Algorithms | Remove a location and clean up incoming adjacency references in the same operation. |
 
 ## Not extracted yet
 
