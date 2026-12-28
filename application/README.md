@@ -166,6 +166,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Default Browser Action](default-browser-action/) | py-Libraries | Open a configured help or documentation URL with the platform browser. |
 | [Active Work Close Guard](active-close-guard/) | YT-Duo | Cancel a native window close while a job is active and save state when it is safe to exit. |
 | [Unsaved Editor Warning](editor-warning/) | RaisanWall | Ask before discarding a dirty form and guard browser navigation while the editor is open. |
+| [Create or Edit Submitter](record-submit/) | RaisanWall | Select POST or PATCH and the corresponding resource path from whether an existing record is being edited. |
 
 ## Not extracted yet
 
