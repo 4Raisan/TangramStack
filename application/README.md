@@ -164,6 +164,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Paired Input Processing](paired-input-processing/) | py-Tricks | Parse two integer lists and apply a function pairwise. |
 | [Elapsed-Time Display](elapsed-time-display/) | py-Libraries | Measure an operation using a performance counter and format the result to two decimal places. |
 | [Default Browser Action](default-browser-action/) | py-Libraries | Open a configured help or documentation URL with the platform browser. |
+| [Active Work Close Guard](active-close-guard/) | YT-Duo | Cancel a native window close while a job is active and save state when it is safe to exit. |
 
 ## Not extracted yet
 
