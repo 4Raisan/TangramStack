@@ -168,6 +168,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Unsaved Editor Warning](editor-warning/) | RaisanWall | Ask before discarding a dirty form and guard browser navigation while the editor is open. |
 | [Create or Edit Submitter](record-submit/) | RaisanWall | Select POST or PATCH and the corresponding resource path from whether an existing record is being edited. |
 | [Rounded Native Window Region](rounded-window/) | NetCroc | Apply a round-rectangle region after a size change and release the GDI object if Windows rejects it. |
+| [Viewer-Only Text Selection](viewer-selection/) | OmniView | Read selected editor or document text while excluding content outside the viewer and code line decorations. |
 
 ## Not extracted yet
 
