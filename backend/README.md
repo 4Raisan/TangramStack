@@ -70,3 +70,4 @@
 | [Public and Private Cache Policy](response-cache-policy/) | RaisanWall | Allow brief public caching for listings while forcing private editor responses to use no-store. |
 | [Optional Authentication](optional-auth/) | Luxora | Permit anonymous requests without credentials while validating any supplied authorization header. |
 | [Data Migration Dry Run](migration-preview/) | Luxora | Verify existing records and report migration counts with writes disabled before running a backfill. |
+| [Markdown Rendering Boundary](markdown-boundary/) | RaisanWall | Convert Markdown or accept authored HTML, then pass both formats through the same tag and attribute allowlist. |
