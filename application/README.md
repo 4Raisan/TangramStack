@@ -129,6 +129,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Plain-Language Error Summary](error-summary/) | NetCroc | Map technical failures to a short title and user-facing explanation while keeping details available. |
 | [Resolver Comparison](resolver-comparison/) | NetCroc | Shuffle repeated DNS measurements and rank by failure count before median latency. |
 | [Baseline Health Check](baseline-health-check/) | NetCroc | Check connectivity and snapshot the adapter before attempting a settings change. |
+| [Data Precision Notice](precision-notice/) | NetCroc | Tell the reader when a chart includes coarse legacy records or minute buckets. |
 
 ## Not extracted yet
 
