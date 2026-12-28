@@ -135,6 +135,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Daily Series Validator](daily-series/) | 4Raisan | Reject gaps, duplicate dates, weekday mismatches and negative counts in a contribution calendar. |
 | [Durable Single-File Write](durable-write/) | 4Raisan | Flush and sync a temporary file in the target folder before replacing the destination. |
 | [SVG Grid Consistency Check](svg-grid/) | 4Raisan | Compare cell positions and contribution levels with expected calendar data. |
+| [HTTPS Link Validator](https-link/) | Portfolio | Require HTTPS and escape the URL before embedding it in generated page markup. |
 
 ## Not extracted yet
 
