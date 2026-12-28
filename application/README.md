@@ -163,6 +163,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Data-Driven Keypad](data-driven-keypad/) | tkinter_Calculator_project01.py | Build button labels and grid coordinates from a small table so layouts can change independently of actions. |
 | [Paired Input Processing](paired-input-processing/) | py-Tricks | Parse two integer lists and apply a function pairwise. |
 | [Elapsed-Time Display](elapsed-time-display/) | py-Libraries | Measure an operation using a performance counter and format the result to two decimal places. |
+| [Default Browser Action](default-browser-action/) | py-Libraries | Open a configured help or documentation URL with the platform browser. |
 
 ## Not extracted yet
 
