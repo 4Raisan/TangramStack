@@ -170,6 +170,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Rounded Native Window Region](rounded-window/) | NetCroc | Apply a round-rectangle region after a size change and release the GDI object if Windows rejects it. |
 | [Viewer-Only Text Selection](viewer-selection/) | OmniView | Read selected editor or document text while excluding content outside the viewer and code line decorations. |
 | [Segmented Clock Stepping](clock-stepping/) | YT-Duo | Increment hours, minutes or seconds with carry through a bounded total-seconds value. |
+| [Saved Graph View Repair](graph-view-repair/) | CodeWeb | Validate restored graph settings and discard filters that no longer correspond to the current document. |
 
 ## Not extracted yet
 
