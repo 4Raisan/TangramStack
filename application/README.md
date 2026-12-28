@@ -137,6 +137,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [SVG Grid Consistency Check](svg-grid/) | 4Raisan | Compare cell positions and contribution levels with expected calendar data. |
 | [HTTPS Link Validator](https-link/) | Portfolio | Require HTTPS and escape the URL before embedding it in generated page markup. |
 | [Visibility-Aware Animation Loop](visible-animation/) | Portfolio | Start a frame only for a visible scene in an active tab and resume on visibility changes. |
+| [High-DPI Canvas Budget](canvas-density/) | Portfolio | Scale the backing canvas to device density with a cap of 2× to limit pixel work. |
 
 ## Not extracted yet
 
