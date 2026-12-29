@@ -193,6 +193,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Persistent Alert Cooldown](alert-cooldown/) | Steama | Consult delivery history before repeating an alert for the same recipient and product. |
 | [Selectable Catalog Sorting](catalog-sort/) | Steama | Switch between user order, discount and price without losing manual positions. |
 | [Basket Savings Summary](basket-savings/) | Steama | Aggregate list prices, sale prices and savings for a single currency. |
+| [Bounded Drawing History](drawing-history/) | WB_Cam | Limit stored canvas snapshots and discard redo history after a new drawing action. |
 
 ## Not extracted yet
 
