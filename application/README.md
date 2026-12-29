@@ -179,6 +179,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Package Dependency Extractor](package-dependencies/) | CodeWeb | Read package dependencies and retain the manifest group for each entry. |
 | [Graph Document Validator and Normalizer](graph-document-normalization/) | CodeWeb | Validate graph records and normalize nodes and edges for display. |
 | [Graph Search and Visibility Filter](graph-visibility-filter/) | CodeWeb | Filter graph nodes by search text, category and focus. |
+| [Automatic Graph Layout Engine](automatic-graph-layout/) | CodeWeb | Calculate initial graph positions while respecting saved layout information. |
 
 ## Not extracted yet
 
