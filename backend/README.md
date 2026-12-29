@@ -76,3 +76,4 @@
 | [Automatic Provider Assignment](provider-assignment/) | Luxora | Select the least busy eligible provider for an open booking. |
 | [Strict ISO Date Validator](iso-date/) | RaisanWall | Validate calendar dates and timestamps before accepting form data. |
 | [Ranked List Input Validator](ranking-validator/) | RaisanWall | Validate a bounded ranking and reject repeated entries. |
+| [HTML and Markdown Excerpts](article-excerpt/) | RaisanWall | Generate a plain-text preview from rendered article content. |
