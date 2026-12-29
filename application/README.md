@@ -206,6 +206,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Relative Comparison Bars](comparison-bars/) | Codex Model Atlas | Scale bar lengths against a shared maximum so values remain comparable across rows. |
 | [Storage Category Mapper](storage-category/) | Nivini | Group disk usage by extension and special filenames, retaining an unknown category. |
 | [Streaming Largest Files](largest-files/) | Nivini | Keep only the largest N files during a directory walk instead of sorting every path. |
+| [Folder Size Rollup](folder-rollup/) | Nivini | Accumulate file counts, folder counts and bytes from children to parents after a scan. |
 
 ## Not extracted yet
 
