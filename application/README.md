@@ -176,6 +176,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Desktop and Browser Download Adapter](download-adapter/) | OmniView | Save a file through a desktop bridge or a browser download. |
 | [Common Directory Detector](common-directory/) | CodeWeb | Find the shared parent directory of normalized source paths. |
 | [Database Model and Schema Extractor](schema-model-extraction/) | CodeWeb | Locate model declarations and table definitions in source text. |
+| [Package Dependency Extractor](package-dependencies/) | CodeWeb | Read package dependencies and retain the manifest group for each entry. |
 
 ## Not extracted yet
 
