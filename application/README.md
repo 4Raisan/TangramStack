@@ -181,6 +181,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Graph Search and Visibility Filter](graph-visibility-filter/) | CodeWeb | Filter graph nodes by search text, category and focus. |
 | [Automatic Graph Layout Engine](automatic-graph-layout/) | CodeWeb | Calculate initial graph positions while respecting saved layout information. |
 | [Calendar and Rolling Periods](period-calculator/) | NetCroc | Convert calendar and rolling period choices into concrete time ranges. |
+| [Human-Readable File Size](file-size/) | YT-Duo | Format byte counts in readable units with consistent precision. |
 
 ## Not extracted yet
 
