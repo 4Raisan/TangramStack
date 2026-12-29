@@ -200,6 +200,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Circular Hue Comparison](hue-distance/) | WB_Cam | Convert RGB samples to HSV and compare hues correctly across the red boundary. |
 | [Staggered Scene Entrances](scene-entrances/) | MotionGraphics | Give text and layers independent delays and easing from one scene clock. |
 | [Seekable Scene Timeline](scene-timeline/) | MotionGraphics | Map an absolute playback position to a scene and local time for scrubbing or rendering. |
+| [Deterministic Frame Capture](frame-capture/) | MotionGraphics | Seek by frame number and allow the browser to repaint before capturing each frame. |
 
 ## Not extracted yet
 
