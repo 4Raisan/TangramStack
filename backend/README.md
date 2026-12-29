@@ -72,3 +72,4 @@
 | [Data Migration Dry Run](migration-preview/) | Luxora | Verify existing records and report migration counts with writes disabled before running a backfill. |
 | [Markdown Rendering Boundary](markdown-boundary/) | RaisanWall | Convert Markdown or accept authored HTML, then pass both formats through the same tag and attribute allowlist. |
 | [Bearer Middleware Adapter](bearer-middleware/) | Luxora | Read an authorization token, attach the verified user to the request and map verification failures to HTTP responses. |
+| [Cancellation Deadline Policy](cancellation-deadline/) | Luxora | Calculate the last permitted cancellation time for a scheduled booking. |
