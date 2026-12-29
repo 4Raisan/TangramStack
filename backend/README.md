@@ -74,3 +74,4 @@
 | [Bearer Middleware Adapter](bearer-middleware/) | Luxora | Read an authorization token, attach the verified user to the request and map verification failures to HTTP responses. |
 | [Cancellation Deadline Policy](cancellation-deadline/) | Luxora | Calculate the last permitted cancellation time for a scheduled booking. |
 | [Automatic Provider Assignment](provider-assignment/) | Luxora | Select the least busy eligible provider for an open booking. |
+| [Strict ISO Date Validator](iso-date/) | RaisanWall | Validate calendar dates and timestamps before accepting form data. |
