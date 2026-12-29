@@ -199,6 +199,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Cursor-Centered Pan and Zoom](anchored-zoom/) | WB_Cam | Keep the board point under a cursor or moving pinch midpoint stable while clamping zoom. |
 | [Circular Hue Comparison](hue-distance/) | WB_Cam | Convert RGB samples to HSV and compare hues correctly across the red boundary. |
 | [Staggered Scene Entrances](scene-entrances/) | MotionGraphics | Give text and layers independent delays and easing from one scene clock. |
+| [Seekable Scene Timeline](scene-timeline/) | MotionGraphics | Map an absolute playback position to a scene and local time for scrubbing or rendering. |
 
 ## Not extracted yet
 
