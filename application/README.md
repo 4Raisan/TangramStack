@@ -188,6 +188,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Transcript Selection Policy](transcript-choice/) | Vision | Rank candidate text files using a saved choice, conventional filenames and the archive name. |
 | [Attachment Lookup Index](attachment-index/) | Vision | Match normalized paths first, accept unique basenames and flag ambiguous files for review. |
 | [Wishlist Reconciliation](wishlist-sync/) | Steama | Compare remote membership with local categories and preserve user organization. |
+| [Currency-Aware Catalog Refresh](catalog-refresh/) | Steama | Reuse fresh product metadata across accounts and refresh when the price currency changes or the record expires. |
 
 ## Not extracted yet
 
