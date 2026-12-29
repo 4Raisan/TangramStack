@@ -182,6 +182,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Automatic Graph Layout Engine](automatic-graph-layout/) | CodeWeb | Calculate initial graph positions while respecting saved layout information. |
 | [Calendar and Rolling Periods](period-calculator/) | NetCroc | Convert calendar and rolling period choices into concrete time ranges. |
 | [Human-Readable File Size](file-size/) | YT-Duo | Format byte counts in readable units with consistent precision. |
+| [Hardware Profile Resolver](hardware-profile/) | PLATTERIQ | Match a device model against ordered rules and fall back to a broader class when no rule matches. |
 
 ## Not extracted yet
 
