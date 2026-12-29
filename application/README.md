@@ -195,6 +195,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Basket Savings Summary](basket-savings/) | Steama | Aggregate list prices, sale prices and savings for a single currency. |
 | [Bounded Drawing History](drawing-history/) | WB_Cam | Limit stored canvas snapshots and discard redo history after a new drawing action. |
 | [Mirrored Camera Coordinates](camera-coordinates/) | WB_Cam | Map camera points to a mirrored, aspect-filled display while accounting for cropping. |
+| [Stroke Hit Testing](stroke-hit/) | WB_Cam | Pick the topmost stroke by measuring point-to-segment distance including stroke width and dots. |
 
 ## Not extracted yet
 
