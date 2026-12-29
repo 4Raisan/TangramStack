@@ -75,3 +75,4 @@
 | [Cancellation Deadline Policy](cancellation-deadline/) | Luxora | Calculate the last permitted cancellation time for a scheduled booking. |
 | [Automatic Provider Assignment](provider-assignment/) | Luxora | Select the least busy eligible provider for an open booking. |
 | [Strict ISO Date Validator](iso-date/) | RaisanWall | Validate calendar dates and timestamps before accepting form data. |
+| [Ranked List Input Validator](ranking-validator/) | RaisanWall | Validate a bounded ranking and reject repeated entries. |
