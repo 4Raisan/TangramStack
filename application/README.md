@@ -174,6 +174,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [ANSI Terminal Output Cleaner](ansi-cleaner/) | YT-Duo | Remove ANSI terminal formatting from captured command output. |
 | [Audio Stream Quality Selector](audio-selector/) | YT-Duo | Select an audio-only stream that meets the requested delivery policy. |
 | [Desktop and Browser Download Adapter](download-adapter/) | OmniView | Save a file through a desktop bridge or a browser download. |
+| [Common Directory Detector](common-directory/) | CodeWeb | Find the shared parent directory of normalized source paths. |
 
 ## Not extracted yet
 
