@@ -177,6 +177,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Common Directory Detector](common-directory/) | CodeWeb | Find the shared parent directory of normalized source paths. |
 | [Database Model and Schema Extractor](schema-model-extraction/) | CodeWeb | Locate model declarations and table definitions in source text. |
 | [Package Dependency Extractor](package-dependencies/) | CodeWeb | Read package dependencies and retain the manifest group for each entry. |
+| [Graph Document Validator and Normalizer](graph-document-normalization/) | CodeWeb | Validate graph records and normalize nodes and edges for display. |
 
 ## Not extracted yet
 
