@@ -202,6 +202,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Seekable Scene Timeline](scene-timeline/) | MotionGraphics | Map an absolute playback position to a scene and local time for scrubbing or rendering. |
 | [Deterministic Frame Capture](frame-capture/) | MotionGraphics | Seek by frame number and allow the browser to repaint before capturing each frame. |
 | [Tri-State Bulk Selection](bulk-selection/) | Codex Model Atlas | Keep a master checkbox in sync with none, some or all eligible rows. |
+| [Token Cost and Turn Budget](token-budget/) | Codex Model Atlas | Apply separate token rates to estimate the cost of one turn and how many fit a budget. |
 
 ## Not extracted yet
 
