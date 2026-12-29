@@ -196,6 +196,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Bounded Drawing History](drawing-history/) | WB_Cam | Limit stored canvas snapshots and discard redo history after a new drawing action. |
 | [Mirrored Camera Coordinates](camera-coordinates/) | WB_Cam | Map camera points to a mirrored, aspect-filled display while accounting for cropping. |
 | [Stroke Hit Testing](stroke-hit/) | WB_Cam | Pick the topmost stroke by measuring point-to-segment distance including stroke width and dots. |
+| [Cursor-Centered Pan and Zoom](anchored-zoom/) | WB_Cam | Keep the board point under a cursor or moving pinch midpoint stable while clamping zoom. |
 
 ## Not extracted yet
 
