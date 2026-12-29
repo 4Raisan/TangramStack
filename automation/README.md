@@ -23,3 +23,4 @@
 | [Theme Preview Renderer](theme-preview/) | 4Raisan | Render SVG assets in controlled light and dark browser viewports for repeatable screenshots. |
 | [Change-Only Asset Commit](asset-commit/) | 4Raisan | Stage only generated outputs and skip the bot commit and push when the staged diff is empty. |
 | [Marked HTML Section Update](marked-section/) | Portfolio | Replace only the region between known markers and fail if they are missing. |
+| [Git Rename and Copy Parser](git-name-status/) | Luxora | Parse Git name-status output and retain both paths for renames and copies. |
