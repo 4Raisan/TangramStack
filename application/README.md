@@ -178,6 +178,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Database Model and Schema Extractor](schema-model-extraction/) | CodeWeb | Locate model declarations and table definitions in source text. |
 | [Package Dependency Extractor](package-dependencies/) | CodeWeb | Read package dependencies and retain the manifest group for each entry. |
 | [Graph Document Validator and Normalizer](graph-document-normalization/) | CodeWeb | Validate graph records and normalize nodes and edges for display. |
+| [Graph Search and Visibility Filter](graph-visibility-filter/) | CodeWeb | Filter graph nodes by search text, category and focus. |
 
 ## Not extracted yet
 
