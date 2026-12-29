@@ -184,6 +184,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Human-Readable File Size](file-size/) | YT-Duo | Format byte counts in readable units with consistent precision. |
 | [Hardware Profile Resolver](hardware-profile/) | PLATTERIQ | Match a device model against ordered rules and fall back to a broader class when no rule matches. |
 | [Visible Range Selection](visible-range/) | Vision | Extend a selection in filtered display order and end incomplete gestures on pointer cancellation. |
+| [ZIP Manifest Identity](zip-manifest/) | Vision | Recognize a previously opened archive by entry names, sizes and CRCs without reading every body. |
 
 ## Not extracted yet
 
