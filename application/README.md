@@ -190,6 +190,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Wishlist Reconciliation](wishlist-sync/) | Steama | Compare remote membership with local categories and preserve user organization. |
 | [Currency-Aware Catalog Refresh](catalog-refresh/) | Steama | Reuse fresh product metadata across accounts and refresh when the price currency changes or the record expires. |
 | [Historical Low Alert Rule](historical-low/) | Steama | Check that a discounted offer meets its previous low before alerting. |
+| [Persistent Alert Cooldown](alert-cooldown/) | Steama | Consult delivery history before repeating an alert for the same recipient and product. |
 
 ## Not extracted yet
 
