@@ -79,3 +79,4 @@
 | [HTML and Markdown Excerpts](article-excerpt/) | RaisanWall | Generate a plain-text preview from rendered article content. |
 | [Cursor-Based Storage Pagination](storage-pagination/) | Quick-Drop-11 | Iterate through object storage pages and detect invalid continuation cursors. |
 | [Public GitHub Repository Fetcher](public-repositories/) | YakKeeper | Request a page of public repositories owned by a GitHub user. |
+| [AI Provider Prefix Router](provider-prefix/) | Cosplay | Resolve a model prefix to an enabled provider by ID or display name. |
