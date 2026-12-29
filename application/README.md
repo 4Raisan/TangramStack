@@ -197,6 +197,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Mirrored Camera Coordinates](camera-coordinates/) | WB_Cam | Map camera points to a mirrored, aspect-filled display while accounting for cropping. |
 | [Stroke Hit Testing](stroke-hit/) | WB_Cam | Pick the topmost stroke by measuring point-to-segment distance including stroke width and dots. |
 | [Cursor-Centered Pan and Zoom](anchored-zoom/) | WB_Cam | Keep the board point under a cursor or moving pinch midpoint stable while clamping zoom. |
+| [Circular Hue Comparison](hue-distance/) | WB_Cam | Convert RGB samples to HSV and compare hues correctly across the red boundary. |
 
 ## Not extracted yet
 
