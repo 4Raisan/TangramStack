@@ -186,6 +186,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Visible Range Selection](visible-range/) | Vision | Extend a selection in filtered display order and end incomplete gestures on pointer cancellation. |
 | [ZIP Manifest Identity](zip-manifest/) | Vision | Recognize a previously opened archive by entry names, sizes and CRCs without reading every body. |
 | [Transcript Selection Policy](transcript-choice/) | Vision | Rank candidate text files using a saved choice, conventional filenames and the archive name. |
+| [Attachment Lookup Index](attachment-index/) | Vision | Match normalized paths first, accept unique basenames and flag ambiguous files for review. |
 
 ## Not extracted yet
 
