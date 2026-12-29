@@ -204,6 +204,7 @@ Use either module independently. To follow YT-Duo’s order, check the app relea
 | [Tri-State Bulk Selection](bulk-selection/) | Codex Model Atlas | Keep a master checkbox in sync with none, some or all eligible rows. |
 | [Token Cost and Turn Budget](token-budget/) | Codex Model Atlas | Apply separate token rates to estimate the cost of one turn and how many fit a budget. |
 | [Relative Comparison Bars](comparison-bars/) | Codex Model Atlas | Scale bar lengths against a shared maximum so values remain comparable across rows. |
+| [Storage Category Mapper](storage-category/) | Nivini | Group disk usage by extension and special filenames, retaining an unknown category. |
 
 ## Not extracted yet
 
